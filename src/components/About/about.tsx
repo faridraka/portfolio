@@ -7,7 +7,7 @@ const About = () => {
         transition: { duration: 1 },
         transitionBehavior: "revert",
       }}
-      style={{ bottom: 50 }}
+      style={{ bottom: 40 }}
       className="w-[700px] my-4 mx-auto bg-fiveth/10 px-8 py-4 border border-secondary rounded-lg relative "
     >
       <h2 className="w-60 mx-auto text-4xl text-center font-UrbanistExtraBold font-bold bg-gradient-to-r from-third to-fourth bg-clip-text text-transparent saturate-200">
