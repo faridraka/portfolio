@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  body {
+    @apply bg-primary font-UrbanistThin;
+  }
+
+  @font-face {
+    font-family: "Urbanist";
+    font-style: normal;
+    font-weight: 400;
+    src: url(/src/assets/font/Urbanist-Thin.ttf) format("truetype");
+  }
+  @font-face {
+    font-family: "Urbanist";
+    font-style: normal;
+    font-weight: 500;
+    src: url(/src/assets/font/Urbanist-SemiBold.ttf) format("truetype");
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
