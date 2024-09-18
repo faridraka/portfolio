@@ -13,7 +13,17 @@ const Button = ({ children, className, ...props }: ButtonComponentProps) => {
   return (
     <div className="relative justify-center">
       <CoolMode options={{ size: 15 }}>
-        <motion.button className={cn(className)} {...props}>
+        <motion.button
+          className={cn(className)}
+          {...props}
+          
+          whileHover={{
+            scale: 1.1,
+            transitionBehavior: "ease-out",
+            filter: "brightness(0.9)",
+          }}
+          whileTap={{ scale: 0.9, transitionBehavior: "ease-out" }}
+        >
           {children}
         </motion.button>
       </CoolMode>

@@ -50,7 +50,7 @@ const Navbar = () => {
   return (
     <>
       <TooltipProvider>
-        <Dock direction="top">
+        <Dock direction="top" className="sticky top-2 z-50">
           {navbarData.map((item) => (
             <DockIcon key={item.name}>
               <Tooltip key={item.name}>

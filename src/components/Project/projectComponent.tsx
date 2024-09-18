@@ -57,22 +57,16 @@ const ProjectComponent = () => {
           }}
         >
           <Button
-            whileHover={{ scale: 1.2 }}
-            whileTap={{ scale: 0.9 }}
             className="bg-fourth py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium"
           >
             <a href="">Live</a>
           </Button>
           <Button
-            whileHover={{ scale: 1.2 }}
-            whileTap={{ scale: 0.9 }}
             className="bg-third py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium"
           >
             <a href="">Demo</a>
           </Button>
           <Button
-            whileHover={{ scale: 1.2 }}
-            whileTap={{ scale: 0.9 }}
             className="bg-gradient-to-r from-third to-fourth py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium"
           >
             <a href="">Desain</a>

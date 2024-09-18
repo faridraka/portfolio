@@ -8,7 +8,7 @@ const Project = () => {
         Highlight Project
       </h1>
       <Projects />
-      <Button whileHover={{ scale: 1.2}} whileTap={{ scale: 0.9 }} className="bg-fourth py-2 px-4 rounded-xl text-lg font-UrbanistExtraBold font-medium">View More</Button>
+      <Button className="bg-fourth py-2 px-4 rounded-xl text-lg font-UrbanistExtraBold font-medium">View More</Button>
     </section>
   );
 };
