@@ -141,7 +141,7 @@ const Header = () => {
         </aside>
       </section>
       <div className="w-80 h-56 bg-fourth rounded-full absolute -top-64 -z-40 saturate-200 left-1/4 blur-[160px]"></div>
-      <h1 className="text-[300px] text-secondary/10 absolute font-UrbanistBold font-black top-[10%] right-[20%] -z-50">
+      <h1 className="text-[300px] text-secondary opacity-5 blur-lg absolute font-UrbanistBold font-black top-[10%] right-[20%] -z-50">
         Zutto
       </h1>
     </header>
