@@ -39,7 +39,7 @@ module.exports = {
       },
       fontFamily: {
         UrbanistThin: ["Urbanist", "sans-serif"],
-        UrbanistExtraBold: ["UrbanistExtraBold", "sans-serif"],
+        UrbanistExtraBold: ["Urbanist", "sans-serif"],
       },
     },
   },

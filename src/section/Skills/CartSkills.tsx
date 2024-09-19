@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { BorderBeam } from "../magicui/border-beam";
+import { BorderBeam } from "../../components/magicui/border-beam";
 
 type CartSkillsProps = {
   icon: JSX.Element;

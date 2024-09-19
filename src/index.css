@@ -14,11 +14,11 @@
     font-weight: 400;
     src: url(/src/assets/font/Urbanist-Thin.ttf) format("truetype");
   }
-  @font-face {
+  @font-face  {
     font-family: "Urbanist";
     font-style: normal;
     font-weight: 500;
-    src: url(/src/assets/font/Urbanist-SemiBold.ttf) format("truetype");
+    src: url(/src/assets/font/Urbanist-ExtraBold.ttf) format("truetype");
   }
 }
 

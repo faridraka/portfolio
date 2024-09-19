@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { memo } from "react";
+import SparklesText from "../../components/magicui/sparkles-text";
 const About = () => {
   return (
     <motion.section
@@ -11,9 +12,7 @@ const About = () => {
       style={{ top: 50 }}
       className="w-[700px] my-4 mx-auto bg-fiveth/10 px-8 py-4 border border-secondary rounded-lg relative"
     >
-      <h2 className="w-60 mx-auto text-4xl text-center font-UrbanistExtraBold font-bold bg-gradient-to-r from-third to-fourth bg-clip-text text-transparent saturate-200">
-        About Me
-      </h2>
+      <SparklesText text="About Me" className="text-4xl" />
       <p className=" p-4 font-UrbanistThin text-secondary/90 font-medium text-xl">
         Graduated from Vocational School in Network and Computer Engineering
         with a score of 84.50, possessing a strong interest in web development
@@ -27,4 +26,4 @@ const About = () => {
   );
 };
 
-export default memo(About)
+export default memo(About);

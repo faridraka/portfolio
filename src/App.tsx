@@ -1,9 +1,9 @@
 import "./App.css";
-import About from "./components/About/about";
-import Header from "./components/Home/header";
+import About from "./section/About/about";
+import Header from "./section/Home/header";
 import Navbar from "./components/navbar";
-import Project from "./components/Project";
-import Skills from "./components/Skills";
+import Project from "./section/Project";
+import Skills from "./section/Skills";
 
 function App() {
   return (

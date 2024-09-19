@@ -1,5 +1,5 @@
 import Icon from "../../assets/icon";
-import Marquee from "../magicui/marquee";
+import Marquee from "../../components/magicui/marquee";
 import CartSkills from "./CartSkills";
 
 const Skills = () => {

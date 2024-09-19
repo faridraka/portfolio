@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { memo, useId, useState } from "react";
-import { BorderBeam } from "../magicui/border-beam";
-import Button from "../ui/button";
+import { BorderBeam } from "../../components/magicui/border-beam";
+import Button from "../../components/ui/button";
 const ProjectComponent = () => {
   const [hover, setHover] = useState(false);
   const [layoutHover, setLayoutHover] = useState(false);
@@ -56,19 +56,13 @@ const ProjectComponent = () => {
             transitionBehavior: "allow-discrete",
           }}
         >
-          <Button
-            className="bg-fourth py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium"
-          >
+          <Button className="bg-fourth py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium">
             <a href="">Live</a>
           </Button>
-          <Button
-            className="bg-third py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium"
-          >
+          <Button className="bg-third py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium">
             <a href="">Demo</a>
           </Button>
-          <Button
-            className="bg-gradient-to-r from-third to-fourth py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium"
-          >
+          <Button className="bg-gradient-to-r from-third to-fourth py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium">
             <a href="">Desain</a>
           </Button>
         </motion.div>
