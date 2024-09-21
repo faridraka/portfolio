@@ -28,29 +28,29 @@ const Header = () => {
     <header className="container text-secondary">
       <section className="flex flex-col gap-4 justify-center items-center mx-16 px-20 pt-10 pb-16">
         <img
-          src="/src/assets/image/3d image.png"
+          src="/src/assets/image/foto.jpg"
           alt=""
           className="w-56 h-56 object-cover rounded-full"
         />
-        <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+        <BoxReveal boxColor={"#4E2DB2"} duration={0.5}>
           <SparklesText
             text="Hello, I'm Farid Raka Pratama"
             className="text-5xl"
           />
         </BoxReveal>
-        <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+        <BoxReveal boxColor={"#4E2DB2"} duration={0.5}>
           <h3 className="text-4xl font-normal">
             I'm a <span className="typed"></span>
           </h3>
         </BoxReveal>
-        <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+        <BoxReveal boxColor={"#4E2DB2"} duration={0.5}>
           <p className="w-[600px] text-2xl font-UrbanistBold font-normal">
             I am a passionate developer with JavaScript, TypeScript and Python
             languages. Have expertise in the field of Web Developer with React
             JS and Vue JS
           </p>
         </BoxReveal>
-        <BoxReveal boxColor={"#5046e6"} duration={0.5}>
+        <BoxReveal boxColor={"#4E2DB2"} duration={0.5}>
           <Button
             className="w-52 text-lg my-8 mx-2 font-UrbanistBold font-bold bg-third p-4 rounded-2xl "
             type="button"
