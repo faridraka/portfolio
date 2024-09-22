@@ -11,9 +11,9 @@ function App() {
     <>
       <Navbar />
       <Header />
+      <Skills />
       <About />
       <Project />
-      <Skills />
       <Certification />
     </>
   );

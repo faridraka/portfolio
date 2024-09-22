@@ -56,13 +56,13 @@ const ProjectComponent = () => {
             transitionBehavior: "allow-discrete",
           }}
         >
-          <Button className="bg-fourth py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium">
+          <Button className="bg-fourth py-2 px-4 rounded-xl text-base font-UrbanistThin font-medium">
             <a href="">Live</a>
           </Button>
-          <Button className="bg-third py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium">
+          <Button className="bg-third py-2 px-4 rounded-xl text-base font-UrbanistThin font-medium">
             <a href="">Demo</a>
           </Button>
-          <Button className="bg-gradient-to-r from-third to-fourth py-2 px-4 rounded-xl text-base font-UrbanistExtraBold font-medium">
+          <Button className="bg-gradient-to-r from-third to-fourth py-2 px-4 rounded-xl text-base font-UrbanistThin font-medium">
             <a href="">Desain</a>
           </Button>
         </motion.div>

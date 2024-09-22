@@ -1,7 +1,7 @@
+
 const Certification = () => {
   return(
     <section id="certification">
-      
     </section>
   )
 }

@@ -21,6 +21,11 @@ const Navbar = () => {
       icon: <Icon.home className="size-8 text-primary" />,
     },
     {
+      name: "Skills",
+      link: "#skills",
+      icon: <Icon.skills className="size-8 text-primary" />,
+    },
+    {
       name: "About",
       link: "#about",
       icon: <Icon.about className="size-8 brightness-50 saturate-0" />,
@@ -29,11 +34,6 @@ const Navbar = () => {
       name: "Project",
       link: "#project",
       icon: <Icon.project className="size-8 text-primary" />,
-    },
-    {
-      name: "Skills",
-      link: "#skills",
-      icon: <Icon.skills className="size-8 text-primary" />,
     },
     {
       name: "Certification",
@@ -50,7 +50,7 @@ const Navbar = () => {
   return (
     <>
       <TooltipProvider>
-        <Dock direction="top" className="sticky top-2 z-50">
+        <Dock direction="top" className="sticky top-1 z-50">
           {navbarData.map((item) => (
             <DockIcon key={item.name}>
               <Tooltip key={item.name}>

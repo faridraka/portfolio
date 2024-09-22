@@ -26,7 +26,7 @@ const Header = () => {
 
   return (
     <header className="container text-secondary">
-      <section className="flex flex-col gap-4 justify-center items-center mx-16 px-20 pt-10 pb-16">
+      <section className="flex flex-col gap-4 justify-center items-center mx-16 px-20 pt-10 mb-10 ">
         <img
           src="/src/assets/image/foto.jpg"
           alt=""
@@ -52,7 +52,7 @@ const Header = () => {
         </BoxReveal>
         <BoxReveal boxColor={"#4E2DB2"} duration={0.5}>
           <Button
-            className="w-52 text-lg my-8 mx-2 font-UrbanistBold font-bold bg-third p-4 rounded-2xl "
+            className="w-52 text-lg my-8 mx-4 font-UrbanistExtraBold font-bold bg-third py-4 px-2 rounded-2xl "
             type="button"
           >
             <a

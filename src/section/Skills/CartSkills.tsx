@@ -12,14 +12,16 @@ const CartSkills = ({ icon, title }: CartSkillsProps) => {
   return (
     <motion.div
       whileTap={{ scale: 0.9 }}
-      whileHover={{ scale: 1.1, backgroundColor: "#080C2E" }}
+      whileHover={{ scale: 1.1 }}
       animate={{
         transition: { duration: 10.5 },
         transitionBehavior: "smooth",
       }}
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
-      className={`w-44 h-28 border-2 ${!hover ? "border-primary" : "border-transparent"} rounded-2xl flex flex-col justify-center items-center relative overflow-hidden`}
+      className={`w-44 h-28 border-2 ${
+        !hover ? "border-primary" : "border-transparent"
+      } rounded-2xl flex flex-col justify-center items-center relative overflow-hidden`}
     >
       {hover && (
         <BorderBeam
@@ -37,7 +39,6 @@ const CartSkills = ({ icon, title }: CartSkillsProps) => {
           transition: { duration: 0.6 },
           transitionBehavior: "smooth",
           position: "absolute",
-          filter: !hover ? "brightness(0)" : "brightness(1)",
         }}
       >
         {icon}
@@ -50,11 +51,10 @@ const CartSkills = ({ icon, title }: CartSkillsProps) => {
           transitionBehavior: "smooth",
           position: "absolute",
         }}
-        className="font-UrbanistExtraBold font-bold text-2xl text-secondary"
+        className="font-UrbanistExtraBold font-bold text-xl text-secondary"
       >
         {title}
       </motion.h1>
-      <motion.div animate={{bottom: !hover ? "-60%" : "30%",transition:{duration:0.7},transitionBehavior:"smooth",position:"absolute"}} className="h-8 w-6 bg-secondary rounded-full rotate-45 blur-xl -z-30"></motion.div>
     </motion.div>
   );
 };

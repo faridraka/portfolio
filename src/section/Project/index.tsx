@@ -10,7 +10,7 @@ const Project = () => {
     >
       <SparklesText text="Highlight Projects" className="text-4xl" />
       <Projects />
-      <Button className="bg-fourth py-2 px-4 rounded-xl text-lg font-UrbanistExtraBold font-medium">
+      <Button className="bg-fourth py-2 px-4 rounded-xl text-base font-UrbanistThin font-medium">
         View More
       </Button>
     </section>

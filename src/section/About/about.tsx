@@ -6,8 +6,8 @@ const About = () => {
     <motion.section
       whileInView={{
         top: 0,
-        transition: { duration: 1 },
-        transitionBehavior: "revert",
+        transition: { duration: 1, },
+        transitionBehavior: "ease-out",
       }}
       style={{ top: 50 }}
       className="w-[700px] my-4 mx-auto bg-fiveth/10 px-8 py-4 border border-secondary rounded-lg relative"
