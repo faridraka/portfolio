@@ -32,14 +32,17 @@ import {
   SiTypescript,
   SiVuedotjs,
 } from "react-icons/si";
-import { TbBrandMysql } from "react-icons/tb";
+import { TbBrandMysql, TbBrandReactNative } from "react-icons/tb";
+
+import foto from "./images/foto.jpg"
+
 import { cn } from "../libs/utils";
 
 type iconProps = IconBaseProps & {
   className?: string;
 };
 
-const Icon = {
+export const Icon = {
   home: ({ className }: iconProps) => (
     <IoHomeOutline className={cn("", className)} />
   ),
@@ -94,6 +97,7 @@ const Icon = {
   react: ({ className }: iconProps) => (
     <FaReact className={cn("text-blue-600 saturate-200", className)} />
   ),
+  reactNative: ({ className }: iconProps) => <TbBrandReactNative className={cn("text-blue-600 saturate-200", className)} />,
   redux: ({ className }: iconProps) => (
     <SiRedux className={cn("text-purple-700 saturate-200", className)} />
   ),
@@ -141,4 +145,6 @@ const Icon = {
   ),
 };
 
-export default Icon;
+export const Img = {
+  foto
+}

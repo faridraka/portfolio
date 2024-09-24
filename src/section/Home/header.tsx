@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import Typed from "typed.js";
-import Icon from "../../assets/icon";
+import { Icon, Img } from "../../assets";
 import Button from "../../components/ui/button";
 import SparklesText from "../../components/magicui/sparkles-text";
 import BoxReveal from "../../components/magicui/box-reveal";
@@ -28,7 +28,7 @@ const Header = () => {
     <header className="container text-secondary">
       <section className="flex flex-col gap-4 justify-center items-center mx-16 px-20 pt-10 mb-10 ">
         <img
-          src="/src/assets/image/foto.jpg"
+          src={Img.foto}
           alt=""
           className="w-56 h-56 object-cover rounded-full"
         />

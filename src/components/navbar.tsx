@@ -1,4 +1,4 @@
-import Icon from "../assets/icon";
+import { Icon } from "../assets";
 import { Dock, DockIcon } from "./magicui/dock";
 import {
   Tooltip,
@@ -11,7 +11,7 @@ type NavbarProps = {
   name: string;
   link: string;
   icon: React.ReactNode;
-}
+};
 
 const Navbar = () => {
   const navbarData: NavbarProps[] = [
