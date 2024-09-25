@@ -1,5 +1,5 @@
 import { motion, MotionProps } from "framer-motion";
-import { ButtonHTMLAttributes } from "react";
+import { ButtonHTMLAttributes, memo } from "react";
 import { cn } from "../../libs/utils";
 import { CoolMode } from "../magicui/cool-mode";
 
@@ -14,7 +14,7 @@ const Button = ({ children, className, ...props }: ButtonComponentProps) => {
     <div className="relative justify-center">
       <CoolMode options={{ size: 15 }}>
         <motion.button
-          className={cn(className)}
+          className={cn("text-secondary",className)}
           {...props}
           
           whileHover={{
@@ -31,4 +31,4 @@ const Button = ({ children, className, ...props }: ButtonComponentProps) => {
   );
 };
 
-export default Button;
+export default memo(Button);

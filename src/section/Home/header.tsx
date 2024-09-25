@@ -25,26 +25,26 @@ const Header = () => {
   });
 
   return (
-    <header className="container text-secondary">
-      <section className="flex flex-col gap-4 justify-center items-center mx-16 px-20 pt-10 mb-10 ">
+    <header className="container text-secondary mx-auto">
+      <section className="w-full flex flex-col gap-4 justify-center items-center pt-10 mb-10 ">
         <img
           src={Img.foto}
           alt=""
-          className="w-56 h-56 object-cover rounded-full"
+          className="md:w-56 md:h-56 sm:w-48 sm:h-48 w-40 h-40 object-cover rounded-full"
         />
         <BoxReveal boxColor={"#4E2DB2"} duration={0.5}>
           <SparklesText
             text="Hello, I'm Farid Raka Pratama"
-            className="text-5xl"
+            className="md:text-5xl sm:text-4xl text-2xl"
           />
         </BoxReveal>
         <BoxReveal boxColor={"#4E2DB2"} duration={0.5}>
-          <h3 className="text-4xl font-normal">
+          <h3 className="md:text-4xl sm:text-3xl text-xl font-normal">
             I'm a <span className="typed"></span>
           </h3>
         </BoxReveal>
         <BoxReveal boxColor={"#4E2DB2"} duration={0.5}>
-          <p className="w-[600px] text-2xl font-UrbanistBold font-normal">
+          <p className="md:w-[600px] sm:w-[500px] w-[340px] md:text-2xl sm:text-xl text-base font-UrbanistBold font-normal">
             I am a passionate developer with JavaScript, TypeScript and Python
             languages. Have expertise in the field of Web Developer with React
             JS and Vue JS
@@ -52,7 +52,7 @@ const Header = () => {
         </BoxReveal>
         <BoxReveal boxColor={"#4E2DB2"} duration={0.5}>
           <Button
-            className="w-52 text-lg my-8 mx-4 font-UrbanistExtraBold font-bold bg-third py-4 px-2 rounded-2xl "
+            className="md:w-52 sm:w-44 w-36 md:text-lg sm:text-base text-sm md:my-8 sm:my-4 my-2 mx-4 font-UrbanistExtraBold font-bold bg-third sm:py-4 sm:px-2 py-3 px-2 rounded-2xl "
             type="button"
           >
             <a
@@ -61,7 +61,7 @@ const Header = () => {
               download={true}
               className="flex flex-row justify-center items-center gap-2"
             >
-              <Icon.download className="w-6 h-6" /> Download CV
+              <Icon.download className="sm:size-6 size-5" /> Download CV
             </a>
           </Button>
         </BoxReveal>

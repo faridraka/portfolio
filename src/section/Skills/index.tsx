@@ -7,101 +7,101 @@ const Skills = () => {
   const skills = [
     {
       name: "HTML",
-      icon: <Icon.html className="size-10" />,
+      icon: <Icon.html className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "CSS",
-      icon: <Icon.css className="size-10" />,
+      icon: <Icon.css className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "JavaScript",
-      icon: <Icon.javascript className="size-10" />,
+      icon: <Icon.javascript className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "TypeScript",
-      icon: <Icon.typescript className="size-10" />,
+      icon: <Icon.typescript className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Bootstrap",
-      icon: <Icon.bootstrap className="size-10" />,
+      icon: <Icon.bootstrap className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Tailwind",
-      icon: <Icon.tailwind className="size-10" />,
+      icon: <Icon.tailwind className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "React",
-      icon: <Icon.react className="size-10" />,
+      icon: <Icon.react className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "React Native",
-      icon: <Icon.reactNative className="size-10" />,
+      icon: <Icon.reactNative className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Next",
-      icon: <Icon.nextjs className="size-10" />,
+      icon: <Icon.nextjs className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Redux",
-      icon: <Icon.redux className="size-10" />,
+      icon: <Icon.redux className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Vue",
-      icon: <Icon.vue className="size-10" />,
+      icon: <Icon.vue className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Nuxt",
-      icon: <Icon.nuxt className="size-10" />,
+      icon: <Icon.nuxt className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Node JS",
-      icon: <Icon.nodejs className="size-10" />,
+      icon: <Icon.nodejs className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Express",
-      icon: <Icon.express className="size-10" />,
+      icon: <Icon.express className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "MongoDB",
-      icon: <Icon.mongodb className="size-10" />,
+      icon: <Icon.mongodb className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "MySQL",
-      icon: <Icon.mysql className="size-10" />,
+      icon: <Icon.mysql className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "PostgreSQL",
-      icon: <Icon.postgresql className="size-10" />,
+      icon: <Icon.postgresql className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Supabase",
-      icon: <Icon.supabase className="size-10" />,
+      icon: <Icon.supabase className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Firebase",
-      icon: <Icon.firebase className="size-10" />,
+      icon: <Icon.firebase className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Prisma",
-      icon: <Icon.prisma className="size-10" />,
+      icon: <Icon.prisma className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Drizzle",
-      icon: <Icon.drizzle className="size-10" />,
+      icon: <Icon.drizzle className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Sequalize",
-      icon: <Icon.sequalize className="size-10" />,
+      icon: <Icon.sequalize className="md:size-10 sm:size-8 size-6" />,
     },
     {
       name: "Framer",
-      icon: <Icon.framer className="size-10" />,
+      icon: <Icon.framer className="md:size-10 sm:size-8 size-6" />,
     },
   ];
   return (
-    <section className="py-10 px-16">
-      <SparklesText text="My Skills" className="text-4xl" />
-      <div className="mx-16 my-6">
+    <section id="skills" className="md:py-10 sm:py-8 py-6 md:px-16 sm:px-8">
+      <SparklesText text="My Skills" className="md:text-4xl sm:text-3xl text-2xl" />
+      <div className="md:mx-16 sm:mx-10 mx-8 md:my-6 sm:my-4 my-2">
         <Marquee pauseOnHover className="[--duration:20s] w-full">
           {skills.slice(0, 11).map((skill, index) => (
             <CartSkills key={index} icon={skill.icon} title={skill.name} />

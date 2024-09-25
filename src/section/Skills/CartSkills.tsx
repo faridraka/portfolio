@@ -19,7 +19,7 @@ const CartSkills = ({ icon, title }: CartSkillsProps) => {
       }}
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
-      className={`w-44 h-28 border-2 ${
+      className={`md:w-44 sm:w-36 w-28 md:h-28 sm:h-24 h-20 border-2 ${
         !hover ? "border-primary" : "border-transparent"
       } rounded-2xl flex flex-col justify-center items-center relative overflow-hidden`}
     >
@@ -51,7 +51,7 @@ const CartSkills = ({ icon, title }: CartSkillsProps) => {
           transitionBehavior: "smooth",
           position: "absolute",
         }}
-        className="font-UrbanistExtraBold font-bold text-xl text-secondary"
+        className="font-UrbanistExtraBold font-bold md:text-xl sm:text-lg text-sm text-secondary"
       >
         {title}
       </motion.h1>

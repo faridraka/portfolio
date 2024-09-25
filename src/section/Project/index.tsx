@@ -6,11 +6,11 @@ const Project = () => {
   return (
     <section
       id="project"
-      className="container my-28 flex flex-col justify-center items-center"
+      className="container mx-auto md:my-28 sm:my-24 my-20 flex flex-col justify-center items-center"
     >
-      <SparklesText text="Highlight Projects" className="text-4xl" />
+      <SparklesText text="Highlight Projects" className="md:text-4xl sm:text-3xl text-2xl" />
       <Projects />
-      <Button className="bg-fourth py-2 px-4 rounded-xl text-base font-UrbanistThin font-medium">
+      <Button className="bg-fourth py-2 px-4 rounded-xl md:text-base text-sm font-UrbanistThin font-medium">
         View More
       </Button>
     </section>

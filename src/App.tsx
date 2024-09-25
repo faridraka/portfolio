@@ -4,7 +4,8 @@ import Header from "./section/Home/header";
 import Navbar from "./components/navbar";
 import Project from "./section/Project";
 import Skills from "./section/Skills";
-import Certification from "./section/Certification";
+import Contact from "./section/contact";
+import Footer from "./components/footer";
 
 function App() {
   return (
@@ -14,7 +15,8 @@ function App() {
       <Skills />
       <About />
       <Project />
-      <Certification />
+      <Contact />
+      <Footer />
     </>
   );
 }

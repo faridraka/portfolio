@@ -34,7 +34,7 @@ import {
 } from "react-icons/si";
 import { TbBrandMysql, TbBrandReactNative } from "react-icons/tb";
 
-import foto from "./images/foto.jpg"
+import foto from "./images/3d image.png"
 
 import { cn } from "../libs/utils";
 

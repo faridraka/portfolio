@@ -18,32 +18,27 @@ const Navbar = () => {
     {
       name: "Home",
       link: "#",
-      icon: <Icon.home className="size-8 text-primary" />,
+      icon: <Icon.home className="md:size-8 sm:size-7 size-6 text-primary" />,
     },
     {
       name: "Skills",
       link: "#skills",
-      icon: <Icon.skills className="size-8 text-primary" />,
+      icon: <Icon.skills className="md:size-8 sm:size-7 size-6 text-primary" />,
     },
     {
       name: "About",
       link: "#about",
-      icon: <Icon.about className="size-8 brightness-50 saturate-0" />,
+      icon: <Icon.about className="md:size-8 sm:size-7 size-6 brightness-50 saturate-0" />,
     },
     {
       name: "Project",
       link: "#project",
-      icon: <Icon.project className="size-8 text-primary" />,
-    },
-    {
-      name: "Certification",
-      link: "#certification",
-      icon: <Icon.certification className="size-8 text-primary" />,
+      icon: <Icon.project className="md:size-8 sm:size-7 size-6 text-primary" />,
     },
     {
       name: "Contact",
       link: "#contact",
-      icon: <Icon.contact className="size-8 text-primary" />,
+      icon: <Icon.contact className="md:size-8 sm:size-7 size-6 text-primary" />,
     },
   ];
 
