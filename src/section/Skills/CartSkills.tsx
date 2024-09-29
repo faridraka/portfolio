@@ -55,6 +55,7 @@ const CartSkills = ({ icon, title }: CartSkillsProps) => {
       >
         {title}
       </motion.h1>
+      <div className="absolute top-1/3 right-1/2 translate-x-1/2 size-4 bg-third blur-lg"></div>
     </motion.div>
   );
 };
