@@ -20,12 +20,12 @@ const ProjectComponent = () => {
         transitionBehavior: "ease-out",
         transition: { duration: 1 },
       }}
-      className="w-full h-auto bg-fiveth px-4 py-3 rounded-md relative"
+      className="w-full h-auto bg-fiveth saturate-150 px-4 py-3 rounded-md relative"
     >
       {layoutHover && (
         <BorderBeam
           borderWidth={2}
-          size={300}
+          size={500}
           duration={2}
           colorFrom="#B21212"
           colorTo="#4E2DB2"

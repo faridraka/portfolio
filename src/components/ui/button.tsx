@@ -11,7 +11,7 @@ type ButtonComponentProps = MotionProps &
 
 const Button = ({ children, className, ...props }: ButtonComponentProps) => {
   return (
-    <div className="relative justify-center">
+    <div className="relative justify-center select-none">
       <CoolMode options={{ size: 15 }}>
         <motion.button
           className={cn("text-secondary",className)}

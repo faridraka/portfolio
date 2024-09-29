@@ -11,7 +11,7 @@ const About = () => {
         transitionBehavior: "ease-out",
       }}
       style={{ top: 50 }}
-      className="md:w-[700px] sm:w-[600px] w-[340px] my-4 mx-auto bg-fiveth/10 md:px-8 sm:px-6 px-4 py-4 border border-secondary rounded-lg relative"
+      className="md:w-[700px] sm:w-[600px] w-[340px] my-4 mx-auto bg-fiveth/30 md:px-8 sm:px-6 px-4 py-4 border border-secondary rounded-lg relative"
     >
       <SparklesText text="About Me" className="md:text-4xl sm:text-3xl text-xl" />
       <p className="md:p-4 sm:p-3 p-2 font-UrbanistThin text-secondary/90 font-medium md:text-xl sm:text-lg text-sm">
