@@ -1,18 +1,17 @@
 import { motion } from "framer-motion";
 import { memo, useId, useState } from "react";
-import { BorderBeam } from "../../components/magicui/border-beam";
 import Button from "../../components/ui/button";
+import SparklesText from "../../components/magicui/sparkles-text";
 const ProjectComponent = () => {
   const [hover, setHover] = useState(false);
-  const [layoutHover, setLayoutHover] = useState(false);
   const id = useId();
 
   return (
     <motion.div
       id={id}
       layout
-      onHoverStart={() => setLayoutHover(true)}
-      onHoverEnd={() => setLayoutHover(false)}
+      onMouseEnter={() => setHover(true)}
+      onMouseLeave={() => setHover(false)}
       initial={{ opacity: 0, top: 0 }}
       whileInView={{
         opacity: 1,
@@ -20,17 +19,8 @@ const ProjectComponent = () => {
         transitionBehavior: "ease-out",
         transition: { duration: 1 },
       }}
-      className="w-full h-auto bg-fiveth saturate-150 px-4 py-3 rounded-md relative"
+      className="w-full h-auto bg-fiveth/30 border-secondary border saturate-150 px-4 py-3 rounded-md relative"
     >
-      {layoutHover && (
-        <BorderBeam
-          borderWidth={2}
-          size={500}
-          duration={2}
-          colorFrom="#B21212"
-          colorTo="#4E2DB2"
-        />
-      )}
       <motion.div
         layout
         onHoverStart={() => setHover(true)}
@@ -67,9 +57,10 @@ const ProjectComponent = () => {
           </Button>
         </motion.div>
       </motion.div>
-      <h1 className="md:text-xl text-lg font-extrabold font-UrbanistExtraBold mt-2">
-        Name Project
-      </h1>
+      <SparklesText
+        text="Name Project"
+        className="md:text-xl text-lg font-extrabold font-UrbanistExtraBold mt-2"
+      />
       <motion.h2
         className="md:text-base text-sm font-UrbanistThin font-medium absolute top-5 right-5 bg-third py-1 px-2 rounded-sm transition-all"
         initial={{ opacity: 0 }}
@@ -80,7 +71,7 @@ const ProjectComponent = () => {
       >
         Type Project
       </motion.h2>
-      <p className="md:h-24 h-20 overflow-y-auto md:text-base text-sm font-UrbanistThin font-medium my-2">
+      <p className="md:h-24 h-20 overflow-y-auto md:text-base text-sm font-UrbanistThin font-medium text-secondary/80 my-2">
         Description Project Lorem ipsum dolor sit amet consectetur adipisicing
         elit. Ratione corrupti, ullam necessitatibus autem rerum sint iste
         voluptates veritatis dicta tempore, animi architecto est nulla! Aliquam
