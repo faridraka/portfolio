@@ -2,7 +2,11 @@ import { motion } from "framer-motion";
 import { memo, useId, useState } from "react";
 import Button from "../../components/ui/button";
 import SparklesText from "../../components/magicui/sparkles-text";
-const ProjectComponent = () => {
+import { DataProjectProps } from "./data";
+
+const ProjectComponent = ({data} : {
+  data: DataProjectProps
+}) => {
   const [hover, setHover] = useState(false);
   const id = useId();
 
@@ -29,7 +33,7 @@ const ProjectComponent = () => {
       >
         <motion.img
           className="w-full md:h-48 sm:h-40 h-36 object-cover rounded transition-all"
-          src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?ixlib=rb-1.2.1&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80"
+          src={data.image}
           animate={{
             scale: hover ? 1.1 : 1,
             filter: hover ? "blur(5px)" : "blur(0)",
@@ -46,19 +50,25 @@ const ProjectComponent = () => {
             transitionBehavior: "allow-discrete",
           }}
         >
-          <Button className="bg-fourth py-2 md:px-4 px-3 rounded-xl text-sm font-UrbanistThin font-medium">
-            <a href="">Live</a>
-          </Button>
-          <Button className="bg-third py-2 md:px-4 px-3 rounded-xl text-sm font-UrbanistThin font-medium">
-            <a href="">Demo</a>
-          </Button>
-          <Button className="bg-gradient-to-r from-third to-fourth py-2 md:px-4 px-3 rounded-xl text-sm font-UrbanistThin font-medium">
-            <a href="">Desain</a>
-          </Button>
+          {data.url.live && (
+            <Button className="bg-fourth py-2 md:px-4 px-3 rounded-xl text-sm font-UrbanistThin font-medium">
+              <a href={data.url.live} target="_blank">Live</a>
+            </Button>
+          )}
+          {data.url.demo && (
+            <Button className="bg-third py-2 md:px-4 px-3 rounded-xl text-sm font-UrbanistThin font-medium">
+              <a href={data.url.demo} target="_blank" >Demo</a>
+            </Button>
+          )}
+          {data.url.desain && (
+            <Button className="bg-gradient-to-r from-third to-fourth py-2 md:px-4 px-3 rounded-xl text-sm font-UrbanistThin font-medium">
+              <a href={data.url.desain} target="_blank" >Desain</a>
+            </Button>
+          )}
         </motion.div>
       </motion.div>
       <SparklesText
-        text="Name Project"
+        text={data.title}
         className="md:text-xl text-lg font-extrabold font-UrbanistExtraBold mt-2"
       />
       <motion.h2
@@ -69,13 +79,10 @@ const ProjectComponent = () => {
           transitionBehavior: "allow-discrete",
         }}
       >
-        Type Project
+        {data.type}
       </motion.h2>
       <p className="md:h-24 h-20 overflow-y-auto md:text-base text-sm font-UrbanistThin font-medium text-secondary/80 my-2">
-        Description Project Lorem ipsum dolor sit amet consectetur adipisicing
-        elit. Ratione corrupti, ullam necessitatibus autem rerum sint iste
-        voluptates veritatis dicta tempore, animi architecto est nulla! Aliquam
-        consequuntur cumque repellendus tenetur atque?
+        {data.description}
       </p>
       <div className="size-6 p-2 rounded-md bg-fourth"></div>
     </motion.div>

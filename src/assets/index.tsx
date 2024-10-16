@@ -34,7 +34,12 @@ import {
 } from "react-icons/si";
 import { TbBrandMysql, TbBrandReactNative } from "react-icons/tb";
 
+// Image 
 import foto from "./images/3d image.png"
+import zuttoCourse from "./images/zuttoCourse.png"
+import zuttoNime from "./images/zuttonime.png"
+import weserve from "./images/weserve.png"
+import codeSansHealth from "./images/codeSansHealth.png"
 
 import { cn } from "../libs/utils";
 
@@ -146,5 +151,9 @@ export const Icon = {
 };
 
 export const Img = {
-  foto
+  foto,
+  zuttoCourse,
+  zuttoNime,
+  weserve,
+  codeSansHealth
 }

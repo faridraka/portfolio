@@ -1,13 +1,12 @@
+import { DataProjectProps } from "./data";
 import ProjectComponent from "./projectComponent";
 
-const Projects = () => {
+const Projects = ({data}: {data: DataProjectProps[] | undefined}) => {
   return (
-    <div
-      className="grid justify-center items-center md:grid-cols-3 sm:grid-cols-2 grid-cols-1 md:gap-8 gap-4 sm:px-10 px-4 md:py-10 py-8 sm:mx-0 mx-4"
-    >
-      <ProjectComponent/>
-      <ProjectComponent/>
-      <ProjectComponent/>
+    <div className="grid justify-center items-center md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-4 md:py-10 py-8 sm:mx-0 mx-4">
+      {data?.map((value,index) => {
+        return <ProjectComponent data={value} key={index} />;
+      })}
     </div>
   );
 };
