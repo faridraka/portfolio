@@ -41,6 +41,9 @@ import zuttoNime from "./images/zuttonime.png"
 import weserve from "./images/weserve.png"
 import codeSansHealth from "./images/codeSansHealth.png"
 
+// File
+import cv from "./CV.pdf"
+
 import { cn } from "../libs/utils";
 
 type iconProps = IconBaseProps & {
@@ -156,4 +159,8 @@ export const Img = {
   zuttoNime,
   weserve,
   codeSansHealth
+}
+
+export const File = {
+  cv
 }

@@ -11,7 +11,7 @@ const Footer = () => {
     },
     {
       name: "LinKedIn",
-      link: "https://www.linkedin.com/in/farid-raka-pratama-9bab89289/",
+      link: "https://www.linkedin.com/in/zutto",
       icon: <Icon.linkedin className="sm:size-6 size-5" />,
     },
     {

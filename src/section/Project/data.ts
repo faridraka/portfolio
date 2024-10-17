@@ -27,7 +27,7 @@ export const dataProject: DataProjectProps[] = [
       desain:
         "https://www.figma.com/design/94VUKINwv1kbqqxxGzB8Kp/Doctors-Theme-figma-Design-(Community)?t=7LwhKxZjoEvAYnoA-0",
     },
-    tech: [],
+    tech: ["React", "TypeScript", "Redux", "Tailwind", "AOS"],
   },
   {
     title: "Weserve",
@@ -41,7 +41,7 @@ export const dataProject: DataProjectProps[] = [
       desain:
         "https://www.figma.com/design/CUN4aqBxTy3isQT0iy00o5/WeServe-Hosting-Provider-Website-Design?m=auto&t=zMu8AlEfDHjXc00q-6",
     },
-    tech: [],
+    tech: ["React", "TypeScript", "Tailwind", "Swiper"],
   },
   {
     title: "ZuttoNime",
@@ -54,7 +54,7 @@ export const dataProject: DataProjectProps[] = [
       demo: "https://github.com/afhiya/ZuttoNime",
       desain: "",
     },
-    tech: [],
+    tech: ["NextJS", "Tailwind", "PostgreSQL", "Prisma"],
   },
   {
     title: "Zutto Course",
@@ -67,6 +67,6 @@ export const dataProject: DataProjectProps[] = [
       demo: "",
       desain: "",
     },
-    tech: ["react", "bootstrap"],
+    tech: ["React", "Bootstrap", "AOS"],
   },
 ];

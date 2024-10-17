@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import Typed from "typed.js";
-import { Icon, Img } from "../../assets";
+import { File, Icon, Img } from "../../assets";
 import Button from "../../components/ui/button";
 import SparklesText from "../../components/magicui/sparkles-text";
 import BoxReveal from "../../components/magicui/box-reveal";
@@ -56,9 +56,9 @@ const Header = () => {
             type="button"
           >
             <a
-              href="/src/assets/CV.pdf"
+              href={File.cv}
               type="application/pdf"
-              download={true}
+              download="CV.pdf"
               className="flex flex-row justify-center items-center gap-2"
             >
               <Icon.download className="sm:size-6 size-5" /> Download CV

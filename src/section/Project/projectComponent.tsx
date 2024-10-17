@@ -84,7 +84,13 @@ const ProjectComponent = ({data} : {
       <p className="md:h-24 h-20 overflow-y-auto md:text-base text-sm font-UrbanistThin font-medium text-secondary/80 my-2">
         {data.description}
       </p>
-      <div className="size-6 p-2 rounded-md bg-fourth"></div>
+      <div className="flex justify-start items-center gap-2 overflow-x-scroll">
+        {data.tech.map(item => {
+          return(
+            <h4 className="w-auto px-2 py-1 text-xs font-UrbanistThin text-secondary border border-secondary bg-fiveth rounded-full">{item}</h4>
+          )
+        })}
+      </div>
     </motion.div>
   );
 };
