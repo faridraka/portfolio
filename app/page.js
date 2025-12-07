@@ -1,7 +1,11 @@
+import HeroSection from "@/components/hero.section";
+import NavSection from "@/components/nav.section";
+
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center">
-      <h1>Test</h1>
-    </div>
+    <main className="container mx-auto min-h-screen px-16">
+      <NavSection/>
+      <HeroSection/>
+    </main>
   );
 }

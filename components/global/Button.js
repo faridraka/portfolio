@@ -1,0 +1,40 @@
+import { cn } from "@/lib/utils"; // optional helper untuk merge className
+import { FiLoader } from "react-icons/fi";
+
+export default function Button({
+  children,
+  icon: Icon,
+  iconPosition = "left",
+  variant = "primary",
+  loading = false,
+  className,
+  ...props
+}) {
+  const baseStyles =
+    "inline-flex items-center gap-2 hover:gap-4 px-8 py-4 rounded-full text-sm font-medium transition-all active:scale-95";
+
+  const variants = {
+    primary: "bg-linear-to-r from-vivid-yellow-4 to-vivid-yellow-2 text-white",
+    outline: "border border-vivid-yellow-5 text-vivid-yellow-5",
+  };
+
+  return (
+    <button
+      disabled={loading}
+      className={cn(baseStyles, variants[variant], className)}
+      {...props}
+    >
+      {loading && <FiLoader className="animate-spin h-5 w-5" />}
+
+      {!loading && Icon && iconPosition === "left" && (
+        <Icon className="h-5 w-5" />
+      )}
+
+      <span>{children}</span>
+
+      {!loading && Icon && iconPosition === "right" && (
+        <Icon className="h-5 w-5" />
+      )}
+    </button>
+  );
+}

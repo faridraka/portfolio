@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: var(--color-vivid-yellow-9);
+  --background: #f8f8f8;
   --foreground: var(--color-rich-black-5);
 }
 
@@ -14,7 +14,6 @@
   --color-rich-black-3: #081521;
   --color-rich-black-4: #0c1721;
   --color-rich-black-5: #101820;
-  --color-rich-black: #101820;
   --color-rich-black-6: #334659;
   --color-rich-black-7: #5e7790;
   --color-rich-black-8: #91acc8;
@@ -24,7 +23,6 @@
   --color-vivid-yellow-3: #ad9d07;
   --color-vivid-yellow-4: #d6c20d;
   --color-vivid-yellow-5: #fee715;
-  --color-vivid-yellow: #fee715;
   --color-vivid-yellow-6: #ffec42;
   --color-vivid-yellow-7: #fff170;
   --color-vivid-yellow-8: #fff59e;
@@ -34,7 +32,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --background: var(--color-rich-black-5);
-    --foreground: var(--color-vivid-yellow-9);
+    --foreground: #fff;
   }
 }
 
