@@ -11,7 +11,7 @@ import { IoMdDownload } from "react-icons/io";
 
 export default function HeroSection() {
   return (
-    <section className="flex justify-center items-start gap-16">
+    <section className="flex justify-center items-start gap-16 mt-16">
       <Content />
       <TerminalCoderCard />
     </section>
