@@ -37,13 +37,13 @@ const Content = () => {
     };
   },[])
   return (
-    <div className="w-full flex flex-col gap-8 mt-16 pr-20">
-      <div className="text-4xl leading-10 font-bold">
+    <div className="w-full flex flex-col gap-8 pr-16">
+      <div className="text-4xl leading-14 font-bold">
         <h1>Hello,</h1>
         <p>
           This is <span className="text-rich-black-8">Farid Raka Pratama</span>.
           I am an Computer Science student with experience in{" "}
-          <span className="text-vivid-yellow-6" ref={el}> </span>.
+          <span className="text-vivid-yellow-6" ref={el}/>.
         </p>
       </div>
       <div className="flex flex-row items-center gap-4">
@@ -96,7 +96,7 @@ const TerminalCoderCard = () => {
 };`;
 
   return (
-    <div className="w-full mt-10 bg-rich-black-1 rounded-xl border border-rich-black-6 shadow-xl overflow-hidden min-h-10">
+    <div className="w-full bg-rich-black-1 rounded-xl border border-rich-black-6 shadow-xl overflow-hidden min-h-10">
       {/* Terminal Top Bar */}
       <div className="flex flex-row justify-between items-center px-4 py-2 border-b border-rich-black-6">
         <div className="flex space-x-2">

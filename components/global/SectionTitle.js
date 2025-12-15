@@ -1,15 +1,15 @@
 export default function SectionTitle({ label, className }) {
   return (
-    <div className={`${className} flex flex-row items-center `}>
-      <span
-        className="px-6 py-2 text-lg font-semibold tracking-wider rounded-md 
-           bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900
-           "
+    <div className={`${className} flex flex-row justify-center items-center`}>
+      <span className="h-0.5 w-40 bg-rich-black-1"></span>
+      <p
+        className="w-auto px-4 py-2 text-lg font-semibold rounded-md 
+           bg-rich-black-1 text-vivid-yellow-8"
       >
         {label}
-      </span>
+      </p>
 
-      <span className="h-0.5 w-40 bg-neutral-900 dark:bg-neutral-200"></span>
+      <span className="h-0.5 w-40 bg-rich-black-1"></span>
     </div>
   );
 }
