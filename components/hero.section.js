@@ -38,12 +38,12 @@ const Content = () => {
   },[])
   return (
     <div className="w-full flex flex-col gap-8 order-1 md:order-0 lg:pr-8 xl:pr-16">
-      <div className="text-2xl lg:text-3xl xl:text-4xl leading-10 lg:leading-12 xl:leading-14 font-bold sm:pr-10 md:pr-0">
+      <div className="text-2xl lg:text-3xl xl:text-4xl leading-10 lg:leading-12 xl:leading-14 font-bold ">
         <h1>Hello,</h1>
         <p>
           This is <span className="text-rich-black-8">Farid Raka Pratama</span>.
           I am an Computer Science student with experience in{" "}
-          <span className="text-vivid-yellow-6" ref={el}/>.
+          <span className="text-xl md:text-2xl text-vivid-yellow-6" ref={el}/>.
         </p>
       </div>
       <div className="flex flex-row items-center gap-4">
