@@ -29,10 +29,10 @@ export default function ContactSection() {
       className="
         max-w-xl mx-auto
         mt-20
-        px-6
+        md:px-6
       "
     >
-      <h2 className="text-3xl font-bold text-center mb-8">Contact Me</h2>
+      <h2 className="text-xl md:text-3xl font-bold text-center mb-8">Contact Me</h2>
 
       <form onSubmit={handleSubmit} className="flex flex-col gap-4" autoComplete="off">
         {/* Name */}

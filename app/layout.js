@@ -18,7 +18,7 @@ export default function RootLayout({ children }) {
         className={`${inter.variable} antialiased`}
       >
         {children}
-        <div className="h-40 w-40 bg-rich-black-9 absolute -top-12 translate-x-130 rounded-full blur-[128px]"></div>
+        <div className="h-40 w-40 bg-rich-black-9 absolute -top-12 md:translate-x-130 rounded-full blur-[128px]"></div>
       </body>
     </html>
   );

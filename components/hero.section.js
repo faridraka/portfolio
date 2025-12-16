@@ -11,7 +11,7 @@ import { IoMdDownload } from "react-icons/io";
 
 export default function HeroSection() {
   return (
-    <section className="flex justify-center items-start gap-16 mt-16">
+    <section className="flex flex-col md:flex-row justify-center items-start gap-12 lg:gap-16 mt-8 md:mt-16">
       <Content />
       <TerminalCoderCard />
     </section>
@@ -37,8 +37,8 @@ const Content = () => {
     };
   },[])
   return (
-    <div className="w-full flex flex-col gap-8 pr-16">
-      <div className="text-4xl leading-14 font-bold">
+    <div className="w-full flex flex-col gap-8 order-1 md:order-0 lg:pr-8 xl:pr-16">
+      <div className="text-2xl lg:text-3xl xl:text-4xl leading-10 lg:leading-12 xl:leading-14 font-bold sm:pr-10 md:pr-0">
         <h1>Hello,</h1>
         <p>
           This is <span className="text-rich-black-8">Farid Raka Pratama</span>.
@@ -50,26 +50,23 @@ const Content = () => {
         <Link href="https://github.com/faridraka" target="_blank">
           <FaGithub
             weight="fill"
-            size={32}
-            className="text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
+            className="size-6 md:size-8 text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
           />
         </Link>
         <Link href="https://linkedin.com/in/faridraka" target="_blank">
           <FaLinkedin
             weight="fill"
-            size={32}
-            className="text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
+            className="size-6 md:size-8 text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
           />
         </Link>
         <Link href="https://www.instagram.com/frdrkaa05/" target="_blank">
           <FaInstagram
             weight="fill"
-            size={32}
-            className="text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
+            className="size-6 md:size-8 text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
           />
         </Link>
       </div>
-      <div className="flex flex-row gap-4">
+      <div className="flex flex-row justify-center md:justify-start gap-4">
         <Button icon={RiContactsFill} iconPosition="right" variant="outline">
           CONTACT ME
         </Button>
@@ -109,7 +106,7 @@ const TerminalCoderCard = () => {
       </div>
 
       {/* Terminal Body */}
-      <div className="px-4 py-2 font-mono text-sm text-gray-200 leading-relaxed">
+      <div className="px-2 lg:px-4 py-2 font-mono text-[10px] sm:text-xs lg:text-sm text-gray-200 lg:leading-relaxed">
         <div className="text-green-400">
           <span className="text-indigo-400">~/portfolio</span>$ node coder.ts
         </div>

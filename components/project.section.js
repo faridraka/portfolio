@@ -9,7 +9,7 @@ export default function ProjectSection() {
   return (
     <section className="mt-20 ">
       <SectionTitle label={"MY PROJECTS"} />
-      <div className="grid grid-cols-3 gap-8 justify-between items-stretch mt-20">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-between items-stretch mt-20">
         {projects.map((project, index) => {
           return (
             <div
@@ -42,7 +42,7 @@ export default function ProjectSection() {
                       className="flex items-center gap-2 relative"
                     >
                       <Icon
-                        className={`size-12 p-2 bg-rich-black-9 rounded-full ${color}`}
+                        className={`size-10 sm:size-12 p-2 bg-rich-black-9 rounded-full ${color}`}
                       />
                       <span className="text-xs text-center p-1 bg-rich-black-6 text-white rounded-md absolute -top-6 translate-x-1 opacity-0 group-hover:opacity-100 transition-opacity 200 ease-in-out">
                         {name}

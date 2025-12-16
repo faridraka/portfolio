@@ -7,7 +7,7 @@ import SkillSection from "@/components/skill.section";
 
 export default function Home() {
   return (
-    <main className="container mx-auto min-h-screen px-20">
+    <main className="container mx-auto min-h-screen px-4 sm:px-8 lg:px-12 xl:px-20">
       <NavSection/>
       <HeroSection/>
       <AboutSection />

@@ -8,6 +8,9 @@
 @theme inline {
   --font-inter: var(--font-inter);
 
+  /* breakpoints */
+  --breakpoint-xs: 25rem;
+
   /* Color */
   --color-rich-black-1: #001121;
   --color-rich-black-2: #041321;
