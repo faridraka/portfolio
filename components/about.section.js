@@ -9,7 +9,7 @@ export default function AboutSection() {
         <p className="text-base md:text-lg leading-6 md:leading-7">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut et doloremque tempora est fugiat vel ab enim quas, in quidem, minima quod labore debitis velit nisi dolore. Modi dicta recusandae, rerum laudantium eveniet iusto vero provident natus asperiores aperiam adipisci vitae voluptate cupiditate minus. Animi ut magnam temporibus voluptas assumenda.</p>
       </div>
       <div className="w-3/4 flex flex-row justify-center gap-0">
-        <Image src={'https://placehold.co/1600x2000.png'} width={250} height={250} alt="Image" className="object-cover size-52 md:size-full" /> 
+        <Image src={'https://placehold.co/1600x2000.png'} width={250} height={250} alt="Image" className="object-cover size-52 md:size-62" /> 
       </div>
     </section>
   );
