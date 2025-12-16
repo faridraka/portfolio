@@ -7,8 +7,8 @@ import Link from "next/link";
 
 export default function ProjectSection() {
   return (
-    <section className="mt-40 ">
-      <SectionTitle label={"PROJECT"} />
+    <section className="mt-20 ">
+      <SectionTitle label={"MY PROJECTS"} />
       <div className="grid grid-cols-3 gap-8 justify-between items-stretch mt-20">
         {projects.map((project, index) => {
           return (

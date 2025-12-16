@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils"; // optional helper untuk merge className
+import { cn } from "@/lib/utils";
 import { FiLoader } from "react-icons/fi";
 
 export default function Button({
@@ -8,10 +8,11 @@ export default function Button({
   variant = "primary",
   loading = false,
   className,
+  type = "button",
   ...props
 }) {
   const baseStyles =
-    "inline-flex items-center gap-2 hover:gap-4 px-8 py-4 rounded-full text-sm font-medium transition-all active:scale-95";
+    "inline-flex items-center justify-center gap-2 hover:gap-4 px-8 py-4 rounded-full text-sm font-medium transition-all active:scale-95";
 
   const variants = {
     primary: "bg-linear-to-r from-vivid-yellow-4 to-vivid-yellow-2 text-white",
@@ -20,6 +21,7 @@ export default function Button({
 
   return (
     <button
+      type={type}
       disabled={loading}
       className={cn(baseStyles, variants[variant], className)}
       {...props}

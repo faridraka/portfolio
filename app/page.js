@@ -1,7 +1,9 @@
 import AboutSection from "@/components/about.section";
+import ContactSection from "@/components/contact.section";
 import HeroSection from "@/components/hero.section";
 import NavSection from "@/components/nav.section";
 import ProjectSection from "@/components/project.section";
+import SkillSection from "@/components/skill.section";
 
 export default function Home() {
   return (
@@ -9,7 +11,9 @@ export default function Home() {
       <NavSection/>
       <HeroSection/>
       <AboutSection />
+      <SkillSection/>
       <ProjectSection />
+      <ContactSection />
     </main>
   );
 }

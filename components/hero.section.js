@@ -23,9 +23,9 @@ const Content = () => {
   useEffect(() => {
     const typed = new Typed(el.current, {
       strings: [
-        "FullStack Developer",
-        "FrontEnd Developer",
-        "BackEnd Developer",
+        "Fullstack Development",
+        "Frontend Development",
+        "Backend Development",
       ],
       typeSpeed: 100,
       backSpeed: 60,
@@ -86,9 +86,9 @@ const TerminalCoderCard = () => {
 `  const coder: Coder = {
   name: "Farid Raka Pratama",
   skills: [
-    "Javascript", "Typescript", "Go", "React.js", "Next.js",
-    "Node.js", "NestJS", "Laravel", "PostgreSQL", "MySQL",
-    "MongoDB", "Redis", "Docker", "Linux",
+    "HTML", "CSS", "JavaScript", "TypeScript", 
+    "Python", "Tailwind CSS", "React.js", "Next.js",
+    "Node.js", "PostgreSQL", "MySQL","MongoDB"
   ],
   hardWorker: true,
   quickLearner: true,
