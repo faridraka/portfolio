@@ -43,7 +43,7 @@ const Content = () => {
         <p>
           This is <span className="text-rich-black-8">Farid Raka Pratama</span>.
           I am an Computer Science student with experience in{" "}
-          <span className="text-xl md:text-2xl text-vivid-yellow-6" ref={el}/>.
+          <span className="text-xl md:text-2xl lg:text-3xl xl:text-4xl text-vivid-yellow-6" ref={el}/>.
         </p>
       </div>
       <div className="flex flex-row items-center gap-4">
