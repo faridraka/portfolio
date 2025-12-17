@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f8f8f8;
-  --foreground: var(--color-rich-black-5);
-}
+    --background: var(--color-rich-black-5);
+    --foreground: #fff;
+  }
 
 @theme inline {
   --font-inter: var(--font-inter);
