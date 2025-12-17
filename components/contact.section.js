@@ -2,46 +2,50 @@
 
 import { useState } from "react";
 import Button from "./global/Button";
+import sendContactEmail from "@/lib/send-email";
 
 export default function ContactSection() {
-  const [form, setForm] = useState({
-    name: "",
-    email: "",
-    message: "",
-  });
+  const [status, setStatus] = useState("idle");
 
-  const handleChange = (e) => {
-    setForm({ ...form, [e.target.name]: e.target.value });
-  };
-
-  const handleSubmit = (e) => {
+  async function handleSubmit(e) {
     e.preventDefault();
+    setStatus("loading");
 
-    // sementara hanya log (nanti bisa kirim ke API / Email)
-    console.log(form);
+    const form = e.currentTarget;
+    const formData = new FormData(form);
 
-    alert("Message sent!");
-    setForm({ name: "", email: "", message: "" });
-  };
+    try {
+      await sendContactEmail(formData);
+      setStatus("success");
+      form.reset();
+    } catch {
+      setStatus("error");
+    }
+  }
 
   return (
     <section
       className="
         max-w-xl mx-auto
         mt-20
+        mb-10
         md:px-6
       "
     >
-      <h2 className="text-xl md:text-3xl font-bold text-center mb-8">Contact Me</h2>
+      <h2 className="text-xl md:text-3xl font-bold text-center mb-8">
+        Contact Me
+      </h2>
 
-      <form onSubmit={handleSubmit} className="flex flex-col gap-4" autoComplete="off">
+      <form
+        onSubmit={handleSubmit}
+        className="flex flex-col gap-4"
+        autoComplete="off"
+      >
         {/* Name */}
         <input
           type="text"
           name="name"
           placeholder="Your Name"
-          value={form.name}
-          onChange={handleChange}
           required
           className="
             w-full
@@ -61,8 +65,6 @@ export default function ContactSection() {
           type="email"
           name="email"
           placeholder="Your Email"
-          value={form.email}
-          onChange={handleChange}
           required
           className="
             w-full
@@ -82,8 +84,6 @@ export default function ContactSection() {
           name="message"
           placeholder="Your Message"
           rows={5}
-          value={form.message}
-          onChange={handleChange}
           required
           className="
             w-full
@@ -99,7 +99,21 @@ export default function ContactSection() {
           "
         />
 
-        <Button>SEND MESSAGE</Button>
+        <Button type="submit" disabled={status === "loading"}>
+          {status === "loading" ? "SENDING..." : "SEND MESSAGE"}
+        </Button>
+
+        {status === "success" && (
+          <p className="text-green-500 text-sm text-center">
+            Message sent successfully!
+          </p>
+        )}
+
+        {status === "error" && (
+          <p className="text-red-500 text-sm text-center">
+            Failed to send message.
+          </p>
+        )}
       </form>
     </section>
   );
