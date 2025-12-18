@@ -14,7 +14,7 @@ export default function Button({
   ...props
 }) {
   const baseStyles =
-    "inline-flex items-center justify-center gap-2 hover:gap-4 px-2 sm:px-4 lg:px-8 py-2 lg:py-4 rounded-full text-xs sm:text-sm font-medium transition-all active:scale-95";
+    "inline-flex items-center justify-center gap-2 hover:gap-4 px-2 sm:px-4 lg:px-8 py-2 lg:py-4 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 ease-out active:scale-95";
 
   const variants = {
     primary: "bg-linear-to-r from-vivid-yellow-4 to-vivid-yellow-2 disabled:from-vivid-yellow-3 disabled:to-vivid-yellow-1 text-white",
