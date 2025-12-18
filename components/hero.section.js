@@ -37,7 +37,7 @@ const Content = () => {
     };
   }, []);
   return (
-    <div className="w-full flex flex-col gap-8 order-1 md:order-0">
+    <section className="w-full flex flex-col gap-8 order-1 md:order-0">
       <div className="text-2xl lg:text-3xl xl:text-4xl leading-10 lg:leading-12 xl:leading-14 font-bold ">
         <h1>Hello,</h1>
         <p>
@@ -78,7 +78,7 @@ const Content = () => {
           </Button>
         </Link>
       </div>
-    </div>
+    </section>
   );
 };
 
