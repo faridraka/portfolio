@@ -3,7 +3,7 @@ import SectionTitle from "./global/SectionTitle";
 
 export default function SkillSection() {
   return (
-    <section className="mt-20 w-full">
+    <section className="mt-20 w-full" id="skills">
       <SectionTitle label={"MY SKILLS"} />
       <div className="grid grid-cols-3 md:grid-cols-5 xl:grid-cols-6 justify-items-center items-stretch gap-2 md:gap-4 mt-10">
         {skills.map(({ name, icon: Icon, color }, index) => {

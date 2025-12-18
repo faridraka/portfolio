@@ -43,7 +43,7 @@ export const skills = [
     color: "text-white"
   },
   {
-    name: "nodejs",
+    name: "Node.js",
     icon: BiLogoNodejs,
     color: "text-green-600"
   },

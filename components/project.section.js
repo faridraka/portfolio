@@ -7,7 +7,7 @@ import Link from "next/link";
 
 export default function ProjectSection() {
   return (
-    <section className="mt-20 ">
+    <section className="mt-20 " id="projects">
       <SectionTitle label={"MY PROJECTS"} />
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-between items-stretch mt-20">
         {projects.map((project, index) => {
@@ -34,7 +34,7 @@ export default function ProjectSection() {
               <p className="text-sm text-center text-gray-400 px-8">
                 {project.descritpion}
               </p>
-              <div className="pb-4 pt-2">
+              <div className="flex flex-row gap-4 pb-4 pt-2">
                 {project.techs.map(({ name, icon: Icon, color }) => {
                   return (
                     <div
@@ -42,9 +42,9 @@ export default function ProjectSection() {
                       className="flex items-center gap-2 relative"
                     >
                       <Icon
-                        className={`size-10 sm:size-12 p-2 bg-rich-black-9 rounded-full ${color}`}
+                        className={`size-10 p-2rounded-full ${color}`}
                       />
-                      <span className="text-xs text-center p-1 bg-rich-black-6 text-white rounded-md absolute -top-6 translate-x-1 opacity-0 group-hover:opacity-100 transition-opacity 200 ease-in-out">
+                      <span className="text-[10px] text-center p-1 bg-rich-black-6 text-white rounded-md absolute -top-6 right-1/2 translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity 200 ease-in-out">
                         {name}
                       </span>
                     </div>

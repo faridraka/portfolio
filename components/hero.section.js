@@ -35,7 +35,7 @@ const Content = () => {
     return () => {
       typed.destroy();
     };
-  },[])
+  }, []);
   return (
     <div className="w-full flex flex-col gap-8 order-1 md:order-0">
       <div className="text-2xl lg:text-3xl xl:text-4xl leading-10 lg:leading-12 xl:leading-14 font-bold ">
@@ -44,7 +44,7 @@ const Content = () => {
           This is <span className="text-rich-black-8">Farid Raka Pratama</span>.
           I am an Computer Science student with experience in{" "}
         </p>
-        <span className="text-vivid-yellow-6" ref={el}/>
+        <span className="text-vivid-yellow-6" ref={el} />
       </div>
       <div className="flex flex-row items-center gap-4">
         <Link href="https://github.com/faridraka" target="_blank">
@@ -67,20 +67,23 @@ const Content = () => {
         </Link>
       </div>
       <div className="flex flex-row justify-center md:justify-start gap-4">
-        <Button icon={RiContactsFill} iconPosition="right" variant="outline">
-          CONTACT ME
-        </Button>
-        <Button icon={IoMdDownload} iconPosition="right">
-          GET RESUME
-        </Button>
+        <Link href={"#contact"}>
+          <Button icon={RiContactsFill} iconPosition="right" variant="outline">
+            CONTACT ME
+          </Button>
+        </Link>
+        <Link href={"https://docs.google.com/document/d/1vwjeYIkkbvWe6hFbXojywALpaKx1tCr8/edit?usp=sharing&ouid=114824886730543210292&rtpof=true&sd=true"} target="_blank">
+          <Button icon={IoMdDownload} iconPosition="right">
+            GET RESUME
+          </Button>
+        </Link>
       </div>
     </div>
   );
 };
 
 const TerminalCoderCard = () => {
-  const code = 
-`  const coder: Coder = {
+  const code = `  const coder: Coder = {
   name: "Farid Raka Pratama",
   skills: [
     "HTML", "CSS", "JavaScript", "TypeScript", 
