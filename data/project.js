@@ -1,11 +1,9 @@
 import { BiLogoMongodb, BiLogoNodejs } from "react-icons/bi";
 import { SiExpress, SiMongoose, SiSwagger } from "react-icons/si";
 
-const { FaReact } = require("react-icons/fa");
-
 export const projects = [
   {
-    title: "Subscription Tracker",
+    title: "Subscription Tracker API",
     demo: "https://github.com/faridraka/subscription-tracker",
     descritpion:
       "I just added a new backend project to my portfolio: a Subscription Management System API designed to handle secure authentication, automated workflows, and efficient subscription operations. This project is part of my journey to strengthen my backend engineering skills and build production-level systems.",

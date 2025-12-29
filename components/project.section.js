@@ -18,7 +18,7 @@ export default function ProjectSection() {
             >
               <div className="relative">
                 <Image
-                  src={project.image}
+                  src={project.image || "https://placehold.co/1280x720"}
                   width={1280}
                   height={720}
                   alt="Project Image"
