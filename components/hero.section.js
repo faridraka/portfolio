@@ -59,7 +59,7 @@ const Content = () => {
             className="size-6 md:size-8 text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
           />
         </Link>
-        <Link href="https://www.instagram.com/frdrkaa05/" target="_blank">
+        <Link href="https://www.instagram.com/fridrkaa/" target="_blank">
           <FaInstagram
             weight="fill"
             className="size-6 md:size-8 text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
