@@ -27,7 +27,7 @@ export const projects = [
     demo: "https://github.com/faridraka/subscription-tracker",
     descritpion:
       "I just added a new backend project to my portfolio: a Subscription Management System API designed to handle secure authentication, automated workflows, and efficient subscription operations. This project is part of my journey to strengthen my backend engineering skills and build production-level systems.",
-    image: "/assets/subscription-tracker.png",
+    image: "/images/subscription-tracker.png",
     techs: [
       {
         name: "Node.js",
