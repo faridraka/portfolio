@@ -44,3 +44,7 @@ body {
   color: var(--foreground);
   @apply font-inter
 }
+
+::-webkit-scrollbar{
+  visibility: hidden;
+}
