@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import Image from "next/image";
 import SectionTitle from "./global/SectionTitle";
@@ -24,7 +24,11 @@ export default function ProjectSection() {
                   alt="Project Image"
                   className="object-cover w-full rounded-xl blur-none group-hover:blur-[2px] transition-all 400 ease-in"
                 />
-                <Link href={project.demo} target="_blank" className="text-lg bg-rich-black-7 p-2 rounded-lg opacity-0 group-hover:opacity-100 absolute bottom-0 group-hover:bottom-1/2 right-1/2 translate-1/2 transition-all duration-500 ease-in-out">
+                <Link
+                  href={project.demo}
+                  target="_blank"
+                  className="text-lg bg-rich-black-7 p-2 rounded-lg opacity-0 group-hover:opacity-100 absolute bottom-0 group-hover:bottom-1/2 right-1/2 translate-1/2 transition-all duration-500 ease-in-out"
+                >
                   See Details{" "}
                 </Link>
               </div>
@@ -41,9 +45,7 @@ export default function ProjectSection() {
                       key={name}
                       className="flex items-center gap-2 relative"
                     >
-                      <Icon
-                        className={`size-10 p-2rounded-full ${color}`}
-                      />
+                      <Icon className={`size-10 p-2rounded-full ${color}`} />
                       <span className="text-[10px] text-center p-1 bg-rich-black-6 text-white rounded-md absolute -top-6 right-1/2 translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity 200 ease-in-out">
                         {name}
                       </span>

@@ -3,7 +3,10 @@ import SectionTitle from "./global/SectionTitle";
 
 export default function AboutSection() {
   return (
-    <section className="w-auto h-auto flex flex-col md:flex-row justify-around items-center gap-10 md:gap-20 mt-40" id="about">
+    <section
+      className="w-auto h-auto flex flex-col md:flex-row justify-around items-center gap-10 md:gap-20 mt-40"
+      id="about"
+    >
       <div className="w-full flex flex-col gap-4 order-1 md:order-0">
         <h4 className="text-xl text-rich-black-9 font-semibold">WHO I AM?</h4>
         <p className="text-base md:text-lg leading-6 md:leading-7">

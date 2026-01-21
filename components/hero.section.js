@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import Typed from "typed.js";
 import CodeBlock from "./global/codeblock";
 import Button from "./global/Button";
 import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
@@ -21,19 +20,26 @@ export default function HeroSection() {
 const Content = () => {
   const el = useRef(null);
   useEffect(() => {
-    const typed = new Typed(el.current, {
-      strings: [
-        "Fullstack Development",
-        "Frontend Development",
-        "Backend Development",
-      ],
-      typeSpeed: 100,
-      backSpeed: 60,
-      loop: true,
-      backDelay: 500,
+    let typedInstance;
+    let mounted = true;
+    import("typed.js").then((TypedModule) => {
+      if (!mounted) return;
+      const TypedClass = TypedModule.default || TypedModule;
+      typedInstance = new TypedClass(el.current, {
+        strings: [
+          "Fullstack Development",
+          "Frontend Development",
+          "Backend Development",
+        ],
+        typeSpeed: 100,
+        backSpeed: 60,
+        loop: true,
+        backDelay: 500,
+      });
     });
     return () => {
-      typed.destroy();
+      mounted = false;
+      if (typedInstance) typedInstance.destroy();
     };
   }, []);
   return (
@@ -47,24 +53,36 @@ const Content = () => {
         <span className="text-vivid-yellow-6" ref={el} />
       </div>
       <div className="flex flex-row items-center gap-4">
-        <Link href="https://github.com/faridraka" target="_blank">
+        <SocialLink
+          href="https://github.com/faridraka"
+          label="Open Farid's GitHub profile in a new tab"
+        >
           <FaGithub
-            weight="fill"
+            aria-hidden="true"
+            focusable="false"
             className="size-6 md:size-8 text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
           />
-        </Link>
-        <Link href="https://linkedin.com/in/faridraka" target="_blank">
+        </SocialLink>
+        <SocialLink
+          href="https://linkedin.com/in/faridraka"
+          label="Open Farid's LinkedIn profile in a new tab"
+        >
           <FaLinkedin
-            weight="fill"
+            aria-hidden="true"
+            focusable="false"
             className="size-6 md:size-8 text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
           />
-        </Link>
-        <Link href="https://www.instagram.com/fridrkaa/" target="_blank">
+        </SocialLink>
+        <SocialLink
+          href="https://www.instagram.com/fridrkaa/"
+          label="Open Farid's Instagram profile in a new tab"
+        >
           <FaInstagram
-            weight="fill"
+            aria-hidden="true"
+            focusable="false"
             className="size-6 md:size-8 text-rich-black-7 hover:text-rich-black-8 hover:scale-105 transition-all"
           />
-        </Link>
+        </SocialLink>
       </div>
       <div className="flex flex-row justify-center md:justify-start gap-4">
         <Link href={"#contact"}>
@@ -72,7 +90,15 @@ const Content = () => {
             CONTACT ME
           </Button>
         </Link>
-        <Link href={"https://docs.google.com/document/d/1vwjeYIkkbvWe6hFbXojywALpaKx1tCr8/edit?usp=sharing&ouid=114824886730543210292&rtpof=true&sd=true"} target="_blank">
+        <Link
+          href={
+            "https://docs.google.com/document/d/1vwjeYIkkbvWe6hFbXojywALpaKx1tCr8/edit?usp=sharing&ouid=114824886730543210292&rtpof=true&sd=true"
+          }
+          target="_blank"
+          rel="noopener noreferrer"
+          prefetch={false}
+          aria-label="Open resume in a new tab"
+        >
           <Button icon={IoMdDownload} iconPosition="right">
             GET RESUME
           </Button>
@@ -82,8 +108,7 @@ const Content = () => {
   );
 };
 
-const TerminalCoderCard = () => {
-  const code = `  const coder: Coder = {
+const CODE = `  const coder: Coder = {
   name: "Farid Raka Pratama",
   skills: [
     "HTML", "CSS", "JavaScript", "TypeScript", 
@@ -95,6 +120,7 @@ const TerminalCoderCard = () => {
   problemSolver: true,
 };`;
 
+const TerminalCoderCard = () => {
   return (
     <div className="w-full bg-rich-black-1 rounded-xl border border-rich-black-6 shadow-xl overflow-hidden min-h-10">
       {/* Terminal Top Bar */}
@@ -113,9 +139,25 @@ const TerminalCoderCard = () => {
         <div className="text-green-400">
           <span className="text-indigo-400">~/portfolio</span>$ node coder.ts
         </div>
-        <CodeBlock code={code} />
+        <CodeBlock code={CODE} />
         <span className="inline-block h-4 w-2 bg-green-400 animate-pulse mt-2"></span>
       </div>
     </div>
   );
 };
+
+// Small accessible wrapper for external social links
+function SocialLink({ href, label, children }) {
+  return (
+    <Link
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      prefetch={false}
+      aria-label={label}
+      className="focus:outline-none focus:ring-2 focus:ring-vivid-yellow-6 rounded"
+    >
+      {children}
+    </Link>
+  );
+}
