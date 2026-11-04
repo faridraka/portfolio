@@ -1,2 +1,42 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
+
+:root {
+  --background: #ffffff;
+  --foreground: var(--color-neutral-900);
+  --muted: var(--color-neutral-100);
+  --muted-foreground: var(--color-neutral-500);
+}
+
+.dark {
+  --background: var(--color-neutral-950);
+  --foreground: var(--color-neutral-50);
+  --muted: var(--color-neutral-800);
+  --muted-foreground: var(--color-neutral-400);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+}
+
+@theme {
+  --color-primary-100: #ffe8e7;
+  --color-primary-300: #ffb0af;
+  --color-primary-400: #ff716c;
+  --color-primary-500: #ed2100; /* base */
+  --color-primary-700: #ac1500;
+  --color-primary-900: #6f0900;
+  --color-primary-950: #380200;
+  --color-primary: var(--color-primary-500);
+
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  font-family: var(--font-mono);
+  background: var(--background);
+  color: var(--foreground);
+}
