@@ -1,0 +1,11 @@
+{
+  "Nav": {
+    "Home": "Home",
+    "About": "About",
+    "Services": "Services",
+    "Projects": "Projects",
+    "Achievements": "Achievements",
+    "Dashboard": "Dashboard",
+    "Contact": "Contact"
+  }
+}

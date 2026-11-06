@@ -1,0 +1,11 @@
+{
+  "Nav": {
+    "Home": "ホーム",
+    "About": "自己紹介",
+    "Services": "サービス",
+    "Projects": "制作実績",
+    "Achievements": "受賞・資格",
+    "Dashboard": "ダッシュボード",
+    "Contact": "お問い合わせ"
+  }
+}
