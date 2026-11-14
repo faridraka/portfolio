@@ -23,7 +23,7 @@
   --color-primary-900: #6f0900;
   --color-primary-950: #380200;
 
-  --font-mono: "JetBrains Mono", monospace;
+  --font-mono: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 }
 
 body {

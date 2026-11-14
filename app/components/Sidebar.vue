@@ -85,14 +85,14 @@ const items = computed<NavigationMenuItem[]>(() => [
       }"
     >
       <template #header>
-        <div class="flex flex-col items-center gap-6 p-6 group">
+        <div class="w-full flex flex-col items-center gap-6 p-6 group">
           <UAvatar
             src="https://placehold.co/600x400"
             class="size-17 p-1 border-2 border-gray-300 dark:border-gray-600 group-hover:border-primary/80 transition-colors ease-in"
           />
           <UUser
             name="Farid Raka Pratama"
-            description="Software Engineer"
+            description="Software Engineer | IT Enthusiast"
             class="text-center"
           />
 
@@ -108,14 +108,16 @@ const items = computed<NavigationMenuItem[]>(() => [
         orientation="vertical"
         variant="link"
         :ui="{
-          link: 'py-2 px-3 my-0.5 gap-4 overflow-hidden rounded-md aria-[current=page]:text-primary aria-[current=page]:before:bg-primary/5 aria-[current=page]:font-semibold aria-[current=page]:border aria-[current=page]:border-primary/60 hover:text-primary',
+          list: 'flex flex-col gap-1',
+          link: 'py-2 px-3 gap-4 overflow-hidden rounded-md aria-[current=page]:text-primary aria-[current=page]:before:bg-primary/5 aria-[current=page]:font-semibold aria-[current=page]:border aria-[current=page]:border-primary/60 hover:text-primary',
           linkLeadingIcon: 'size-4.5 group-hover:text-primary',
           linkTrailingIcon: 'size-4.5',
+          root: 'py-6',
         }"
       />
 
       <template #footer>
-        <div class="flex flex-col items-center gap-2 p-4">
+        <div class="flex flex-col items-center gap-2 p-2">
           <p class="text-[9px] font-normal text-muted-foreground text-center">
             &copy; 2024 Farid Raka Pratama. All rights reserved.
           </p>
