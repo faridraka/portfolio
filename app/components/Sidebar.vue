@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { NavigationMenuItem, SidebarProps } from "@nuxt/ui";
+import type { NavigationMenuItem } from "@nuxt/ui";
 
 // Ignore the props for the example
 withDefaults(
@@ -16,15 +16,15 @@ withDefaults(
 );
 
 const { t } = useI18n();
+const route = useRoute();
 const open = ref(true);
+const isMobile = useMediaQuery("(max-width: 1023.98px)");
 
-const isTablet = useMediaQuery("(min-width: 768px) and (max-width: 1023px)");
 watch(
-  isTablet,
-  (tablet) => {
-    if (tablet) open.value = false;
+  () => route.fullPath,
+  () => {
+    if (isMobile.value) open.value = false;
   },
-  { immediate: true },
 );
 
 const items = computed<NavigationMenuItem[]>(() => [
@@ -84,8 +84,17 @@ const items = computed<NavigationMenuItem[]>(() => [
         gap: 'md:max-lg:hidden',
       }"
     >
-      <template #header>
-        <div class="w-full flex flex-col items-center gap-6 p-6 group">
+      <template #header="{ close }">
+        <div class="w-full flex flex-col items-center gap-6 p-6 group relative">
+          <UButton
+            icon="i-lucide-x"
+            color="neutral"
+            variant="ghost"
+            class="absolute end-0 top-0 lg:hidden"
+            aria-label="Close navigation"
+            @click="close"
+          />
+
           <UAvatar
             src="https://placehold.co/600x400"
             class="size-17 p-1 border-2 border-gray-300 dark:border-gray-600 group-hover:border-primary/80 transition-colors ease-in"
@@ -126,9 +135,23 @@ const items = computed<NavigationMenuItem[]>(() => [
     </USidebar>
 
     <div
-      class="flex-1 flex flex-col overflow-hidden lg:peer-data-[variant=floating]:my-4 peer-data-[variant=inset]:m-4 lg:peer-data-[variant=inset]:not-peer-data-[collapsible=offcanvas]:ms-0 peer-data-[variant=inset]:rounded-xl peer-data-[variant=inset]:shadow-sm peer-data-[variant=inset]:ring peer-data-[variant=inset]:ring-default bg-default"
+      class="flex-1 min-w-0 flex flex-col overflow-x-clip lg:peer-data-[variant=floating]:my-4 peer-data-[variant=inset]:m-4 lg:peer-data-[variant=inset]:not-peer-data-[collapsible=offcanvas]:ms-0 peer-data-[variant=inset]:rounded-xl peer-data-[variant=inset]:shadow-sm peer-data-[variant=inset]:ring peer-data-[variant=inset]:ring-default bg-default"
     >
-      <div class="flex-1 py-16 px-12">
+      <header
+        class="sticky top-0 z-20 flex items-center gap-2 border-b border-default bg-default/90 px-4 py-3 backdrop-blur lg:hidden"
+      >
+        <UButton
+          icon="i-lucide-menu"
+          color="neutral"
+          variant="ghost"
+          aria-label="Open navigation"
+          aria-haspopup="dialog"
+          :aria-expanded="open"
+          @click="open = true"
+        />
+      </header>
+
+      <div class="flex-1 px-4 py-8 sm:px-6 md:py-10 lg:px-12 lg:py-16">
         <slot />
       </div>
     </div>
