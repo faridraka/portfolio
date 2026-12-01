@@ -12,5 +12,6 @@
     <p>I'm a passionate software engineer with experience in building scalable web applications. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eum tenetur, magnam neque commodi quae porro perferendis quam distinctio aspernatur recusandae veritatis est aliquam, dicta pariatur et mollitia voluptatibus nostrum provident fuga deleniti explicabo nemo eaque quia reiciendis? Quae ad a, quo laborum nesciunt, explicabo in hic quia autem sit illum.</p>
     <hr class="text-zinc-300 dark:text-zinc-900" />
 
+    <SkillList />
   </section>
 </template>
