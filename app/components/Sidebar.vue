@@ -16,6 +16,7 @@ withDefaults(
 );
 
 const { t } = useI18n();
+const localePath = useLocalePath();
 const route = useRoute();
 const open = ref(true);
 const isMobile = useMediaQuery("(max-width: 1023.98px)");
@@ -31,37 +32,37 @@ const items = computed<NavigationMenuItem[]>(() => [
   {
     label: t("Nav.Home"),
     icon: "i-lucide-house",
-    to: "/",
+    to: localePath("/"),
   },
   {
     label: t("Nav.About"),
     icon: "i-lucide-user",
-    to: "/about",
+    to: localePath("/about"),
   },
   {
     label: t("Nav.Services"),
     icon: "i-lucide-server",
-    to: "/services",
+    to: localePath("/services"),
   },
   {
     label: t("Nav.Projects"),
     icon: "i-lucide-briefcase",
-    to: "/projects",
+    to: localePath("/projects"),
   },
   {
     label: t("Nav.Achievements"),
     icon: "i-lucide-trophy",
-    to: "/achievements",
+    to: localePath("/achievements"),
   },
   {
     label: t("Nav.Dashboard"),
     icon: "i-lucide-layout-dashboard",
-    to: "/dashboard",
+    to: localePath("/dashboard"),
   },
   {
     label: t("Nav.Contact"),
     icon: "i-lucide-mail",
-    to: "/contact",
+    to: localePath("/contact"),
   },
 ]);
 </script>

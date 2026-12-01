@@ -2,17 +2,18 @@
 import type { NuxtError } from '#app'
 const props = defineProps<{ error: NuxtError }>();
 
+const { t } = useI18n();
+const localePath = useLocalePath();
+
 const statusCode = computed(() => props.error?.statusCode ?? 404);
 const isNotFound = computed(() => statusCode.value === 404);
 
 const heading = computed(() =>
-  isNotFound.value ? "Oops! Page Not Found" : "This page failed to load",
+  isNotFound.value ? t("Error.NotFoundTitle") : t("Error.GenericTitle"),
 );
 
 const lead = computed(() =>
-  isNotFound.value
-    ? "Looks like you're lost in another dimension. The page you're looking for doesn't exist or has been moved."
-    : "The server returned an error while building this page. Try again in a moment.",
+  isNotFound.value ? t("Error.NotFoundLead") : t("Error.GenericLead"),
 );
 
 useHead({
@@ -20,7 +21,7 @@ useHead({
 });
 
 function goHome() {
-  clearError({ redirect: "/" });
+  clearError({ redirect: localePath("/") });
 }
 </script>
 
@@ -42,7 +43,7 @@ function goHome() {
         <div class="flex justify-center">
           <UButton
             icon="i-lucide-house"
-            label="Back to Home"
+            :label="t('Error.BackHome')"
             size="lg"
             color="primary"
             variant="outline"

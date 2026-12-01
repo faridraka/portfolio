@@ -1,0 +1,9 @@
+{
+  "Error": {
+    "NotFoundTitle": "Ups! Halaman Tidak Ditemukan",
+    "NotFoundLead": "Sepertinya kamu tersesat di dimensi lain. Halaman yang kamu cari tidak ada atau sudah dipindahkan.",
+    "GenericTitle": "Halaman gagal dimuat",
+    "GenericLead": "Server mengalami error saat membuat halaman ini. Coba lagi beberapa saat lagi.",
+    "BackHome": "Kembali ke Beranda"
+  }
+}

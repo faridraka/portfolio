@@ -1,0 +1,9 @@
+{
+  "Error": {
+    "NotFoundTitle": "Oops! Page Not Found",
+    "NotFoundLead": "Looks like you're lost in another dimension. The page you're looking for doesn't exist or has been moved.",
+    "GenericTitle": "This page failed to load",
+    "GenericLead": "The server returned an error while building this page. Try again in a moment.",
+    "BackHome": "Back to Home"
+  }
+}
