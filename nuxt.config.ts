@@ -22,17 +22,17 @@ export default defineNuxtConfig({
       {
         code: "en",
         name: "English",
-        files: ["en/nav.json", "en/error.json", 'en/contact.json'],
+        files: ["en/nav.json", "en/error.json", 'en/contact.json', 'en/services.json'],
       },
       {
         code: "id",
         name: "Indonesian",
-        files: ["id/nav.json", "id/error.json", 'id/contact.json'],
+        files: ["id/nav.json", "id/error.json", 'id/contact.json', 'id/services.json'],
       },
       {
         code: "ja",
         name: "日本語",
-        files: ["ja/nav.json", "ja/error.json", 'ja/contact.json'],
+        files: ["ja/nav.json", "ja/error.json", 'ja/contact.json', 'ja/services.json'],
       },
     ],
   },

@@ -1,0 +1,44 @@
+{
+  "Services": {
+    "Title": "My Services",
+    "Description": "Explore the services I offer and how I can help you achieve your goals.",
+    "Cta": "Let's Talk",
+    "LearnMore": "Learn more",
+    "Items": {
+      "devops": {
+        "Title": "DevOps",
+        "Desc": "Automating delivery pipelines and infrastructure for reliable releases.",
+        "Features": [
+          "CI/CD Pipelines",
+          "Docker & Kubernetes",
+          "Cloud Infrastructure",
+          "Monitoring & Logging"
+        ]
+      },
+      "fullstack": {
+        "Title": "Fullstack Development",
+        "Desc": "Building fast, responsive, and scalable web applications end to end.",
+        "Features": [
+          "Frontend with Vue & Nuxt",
+          "Backend & REST APIs",
+          "Database Design",
+          "Performance Tuning"
+        ]
+      },
+      "ml": {
+        "Title": "Machine Learning",
+        "Desc": "Turning data into models and intelligent features for real products.",
+        "Features": [
+          "Data Preprocessing",
+          "Model Training & Evaluation",
+          "Model Deployment (MLOps)",
+          "AI-powered Features"
+        ]
+      }
+    },
+    "Seo": {
+      "Title": "My Services | My Portfolio",
+      "Description": "DevOps, fullstack development, and machine learning services to help you build and ship reliable products."
+    }
+  }
+}

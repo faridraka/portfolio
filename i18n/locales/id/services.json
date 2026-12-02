@@ -1,0 +1,44 @@
+{
+  "Services": {
+    "Title": "Layanan Saya",
+    "Description": "Lihat layanan yang saya tawarkan dan bagaimana saya bisa membantu mencapai tujuan Anda.",
+    "Cta": "Ayo Diskusi",
+    "LearnMore": "Selengkapnya",
+    "Items": {
+      "devops": {
+        "Title": "DevOps",
+        "Desc": "Mengotomatiskan pipeline pengiriman dan infrastruktur untuk rilis yang andal.",
+        "Features": [
+          "Pipeline CI/CD",
+          "Docker & Kubernetes",
+          "Infrastruktur Cloud",
+          "Monitoring & Logging"
+        ]
+      },
+      "fullstack": {
+        "Title": "Pengembangan Fullstack",
+        "Desc": "Membangun aplikasi web yang cepat, responsif, dan skalabel dari ujung ke ujung.",
+        "Features": [
+          "Frontend dengan Vue & Nuxt",
+          "Backend & REST API",
+          "Desain Database",
+          "Optimasi Performa"
+        ]
+      },
+      "ml": {
+        "Title": "Machine Learning",
+        "Desc": "Mengubah data menjadi model dan fitur cerdas untuk produk nyata.",
+        "Features": [
+          "Pra-pemrosesan Data",
+          "Pelatihan & Evaluasi Model",
+          "Deploy Model (MLOps)",
+          "Fitur Berbasis AI"
+        ]
+      }
+    },
+    "Seo": {
+      "Title": "Layanan Saya | Portofolio Saya",
+      "Description": "Layanan DevOps, pengembangan fullstack, dan machine learning untuk membantu Anda membangun dan merilis produk yang andal."
+    }
+  }
+}
