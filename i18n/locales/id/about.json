@@ -1,0 +1,49 @@
+{
+  "About": {
+    "Title": "Tentang Saya",
+    "Description": "Kenali lebih dekat saya dan perjalanan saya.",
+    "PortraitAlt": "Potret Farid Raka Pratama",
+    "IntroLabel": "Perkenalan",
+    "Role": "Backend Engineer",
+    "RoleExtra": "Penggemar DevOps & Cloud Engineering",
+    "Location": "Jakarta, Indonesia",
+    "DownloadCv": "Unduh CV",
+    "Contact": "Hubungi",
+    "Background": {
+      "Title": "Latar Belakang",
+      "Description": "Ringkasan singkat perjalanan, minat, dan pekerjaan yang saya sukai.",
+      "P1": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.",
+      "P2": "Aenean lacinia bibendum nulla sed consectetur. Nullam quis risus eget urna mollis ornare vel eu leo. Curabitur blandit tempus porttitor."
+    },
+    "Work": {
+      "Title": "Pengalaman Kerja",
+      "Description": "Peran dan proyek tempat saya membangun, merilis, dan memelihara perangkat lunak serta infrastruktur."
+    },
+    "Education": {
+      "Title": "Pendidikan",
+      "Description": "Fondasi formal di balik pekerjaan engineering saya.",
+      "Degree": "Jurusan",
+      "Result": "Hasil",
+      "Items": {
+        "cakrawala": {
+          "Institution": "Universitas Cakrawala",
+          "Location": "Jakarta, Indonesia",
+          "Period": "September 2025 – Sekarang",
+          "Degree": "Ilmu Komputer",
+          "Result": "IPK Kumulatif: 3,71/4,00 (saat ini)"
+        },
+        "smkn1": {
+          "Institution": "SMKN 1 Batanghari",
+          "Location": "Jambi, Indonesia",
+          "Period": "Juli 2021 – Maret 2024",
+          "Degree": "Teknik Komputer dan Jaringan",
+          "Result": "Nilai Akhir: 84,50/100"
+        }
+      }
+    },
+    "Seo": {
+      "Title": "Tentang — Farid Raka Pratama",
+      "Description": "Backend engineer dengan pengalaman langsung di Golang, gRPC, PostgreSQL, infrastruktur jaringan, dan pengembangan full-stack."
+    }
+  }
+}

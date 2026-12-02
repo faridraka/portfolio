@@ -1,0 +1,49 @@
+{
+  "About": {
+    "Title": "About Me",
+    "Description": "Learn more about me and my journey.",
+    "PortraitAlt": "Portrait of Farid Raka Pratama",
+    "IntroLabel": "Introduction",
+    "Role": "Backend Engineer",
+    "RoleExtra": "DevOps & Cloud Engineering Enthusiast",
+    "Location": "Jakarta, Indonesia",
+    "DownloadCv": "Download CV",
+    "Contact": "Contact",
+    "Background": {
+      "Title": "Background",
+      "Description": "A short summary of my path, interests, and the work I enjoy doing.",
+      "P1": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.",
+      "P2": "Aenean lacinia bibendum nulla sed consectetur. Nullam quis risus eget urna mollis ornare vel eu leo. Curabitur blandit tempus porttitor."
+    },
+    "Work": {
+      "Title": "Work Experience",
+      "Description": "Roles and projects where I have built, shipped, and maintained software and infrastructure."
+    },
+    "Education": {
+      "Title": "Education",
+      "Description": "The formal foundation behind my engineering work.",
+      "Degree": "Degree",
+      "Result": "Result",
+      "Items": {
+        "cakrawala": {
+          "Institution": "Cakrawala University",
+          "Location": "Jakarta, Indonesia",
+          "Period": "September 2025 – Present",
+          "Degree": "Computer Science",
+          "Result": "Cumulative GPA: 3.71/4.00 (current)"
+        },
+        "smkn1": {
+          "Institution": "SMKN 1 Batanghari",
+          "Location": "Jambi, Indonesia",
+          "Period": "July 2021 – March 2024",
+          "Degree": "Computer and Network Engineering",
+          "Result": "Final Score: 84.50/100"
+        }
+      }
+    },
+    "Seo": {
+      "Title": "About — Farid Raka Pratama",
+      "Description": "Backend engineer with hands-on experience in Golang, gRPC, PostgreSQL, network infrastructure, and full-stack development."
+    }
+  }
+}

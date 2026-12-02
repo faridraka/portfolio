@@ -1,0 +1,49 @@
+{
+  "About": {
+    "Title": "自己紹介",
+    "Description": "私と私のこれまでの歩みについてご紹介します。",
+    "PortraitAlt": "Farid Raka Pratamaのポートレート",
+    "IntroLabel": "紹介",
+    "Role": "バックエンドエンジニア",
+    "RoleExtra": "DevOps・クラウドエンジニアリングに関心あり",
+    "Location": "インドネシア、ジャカルタ",
+    "DownloadCv": "CVをダウンロード",
+    "Contact": "連絡する",
+    "Background": {
+      "Title": "経歴",
+      "Description": "これまでの歩み、興味、そして好きな仕事の簡単なまとめです。",
+      "P1": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.",
+      "P2": "Aenean lacinia bibendum nulla sed consectetur. Nullam quis risus eget urna mollis ornare vel eu leo. Curabitur blandit tempus porttitor."
+    },
+    "Work": {
+      "Title": "職務経歴",
+      "Description": "ソフトウェアとインフラの構築、リリース、保守に携わった役割とプロジェクトです。"
+    },
+    "Education": {
+      "Title": "学歴",
+      "Description": "エンジニアリングの土台となっている学びです。",
+      "Degree": "専攻",
+      "Result": "成績",
+      "Items": {
+        "cakrawala": {
+          "Institution": "チャクラワラ大学",
+          "Location": "インドネシア、ジャカルタ",
+          "Period": "2025年9月 – 現在",
+          "Degree": "コンピュータサイエンス",
+          "Result": "累積GPA：3.71/4.00（現在）"
+        },
+        "smkn1": {
+          "Institution": "SMKN 1 バタンハリ",
+          "Location": "インドネシア、ジャンビ",
+          "Period": "2021年7月 – 2024年3月",
+          "Degree": "コンピュータ・ネットワーク工学",
+          "Result": "最終成績：84.50/100"
+        }
+      }
+    },
+    "Seo": {
+      "Title": "自己紹介 — Farid Raka Pratama",
+      "Description": "Golang、gRPC、PostgreSQL、ネットワークインフラ、フルスタック開発の実務経験を持つバックエンドエンジニアです。"
+    }
+  }
+}

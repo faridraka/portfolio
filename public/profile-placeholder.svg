@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18181b" />
+      <stop offset="1" stop-color="#27272a" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.82" r="0.7">
+      <stop offset="0" stop-color="#ed2100" stop-opacity="0.45" />
+      <stop offset="1" stop-color="#ed2100" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05" />
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <rect width="800" height="1000" fill="url(#grid)" />
+  <circle cx="600" cy="820" r="430" fill="url(#glow)" />
+  <circle cx="400" cy="440" r="150" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" />
+  <text x="400" y="492" text-anchor="middle" font-family="Space Grotesk, ui-sans-serif, system-ui, sans-serif" font-size="148" font-weight="700" letter-spacing="8" fill="#fafafa" fill-opacity="0.92">FR</text>
+  <text x="400" y="570" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" letter-spacing="6" fill="#a1a1aa">PORTRAIT</text>
+</svg>
