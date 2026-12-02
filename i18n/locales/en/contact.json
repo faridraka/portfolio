@@ -1,0 +1,22 @@
+{
+  "Contact": {
+    "Title": "Get in Touch",
+    "Description": "Feel free to reach out for collaborations, questions, or just to say hello.",
+    "Email": {
+      "Title": "Email Me",
+      "Desc": "For project inquiries or just to say hi.",
+      "Btn": "Send Email"
+    },
+    "Cards": {
+      "ig": { "Desc": "Daily updates & photography." },
+      "linkedin": { "Desc": "Professional connections & resume." },
+      "upwork": { "Desc": "Hire me for freelance projects." },
+      "github": { "Desc": "Code repositories & contributions." },
+      "wa": { "Desc": "Fast response chat." }
+    },
+    "Seo": {
+      "Title": "Contact Me | My Portfolio",
+      "Description": "Get in touch for collaborations, freelance projects, or questions. Reach me via email, LinkedIn, Upwork, GitHub, or WhatsApp."
+    }
+  }
+}

@@ -10,6 +10,7 @@ export default defineNuxtConfig({
     },
   },
   i18n: {
+    baseUrl: "https://faridraka.dev",
     defaultLocale: "en",
     strategy: "prefix_except_default",
     detectBrowserLanguage:{
@@ -21,17 +22,17 @@ export default defineNuxtConfig({
       {
         code: "en",
         name: "English",
-        files: ["en/nav.json", "en/error.json"],
+        files: ["en/nav.json", "en/error.json", 'en/contact.json'],
       },
       {
         code: "id",
         name: "Indonesian",
-        files: ["id/nav.json", "id/error.json"],
+        files: ["id/nav.json", "id/error.json", 'id/contact.json'],
       },
       {
         code: "ja",
         name: "日本語",
-        files: ["ja/nav.json", "ja/error.json"],
+        files: ["ja/nav.json", "ja/error.json", 'ja/contact.json'],
       },
     ],
   },

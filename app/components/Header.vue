@@ -34,7 +34,7 @@ const sizes = {
 <template>
   <div>
     <header
-      class="flex flex-col sm:flex-row sm:items-start sm:justify-between"
+      class="flex flex-col sm:flex-row sm:items-end sm:justify-between"
       :class="[sizes[size].wrapper, divider && 'border-b border-default']"
     >
       <div class="min-w-0 space-y-1">

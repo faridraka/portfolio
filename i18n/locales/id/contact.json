@@ -1,0 +1,22 @@
+{
+  "Contact": {
+    "Title": "Hubungi Saya",
+    "Description": "Silakan hubungi saya untuk kolaborasi, pertanyaan, atau sekadar menyapa.",
+    "Email": {
+      "Title": "Kirim Email",
+      "Desc": "Untuk pertanyaan proyek atau sekadar menyapa.",
+      "Btn": "Kirim Email"
+    },
+    "Cards": {
+      "ig": { "Desc": "Update harian & fotografi." },
+      "linkedin": { "Desc": "Koneksi profesional & resume." },
+      "upwork": { "Desc": "Pekerjakan saya untuk proyek freelance." },
+      "github": { "Desc": "Repositori kode & kontribusi." },
+      "wa": { "Desc": "Chat dengan respons cepat." }
+    },
+    "Seo": {
+      "Title": "Hubungi Saya | Portofolio Saya",
+      "Description": "Hubungi saya untuk kolaborasi, proyek freelance, atau pertanyaan. Tersedia lewat email, LinkedIn, Upwork, GitHub, atau WhatsApp."
+    }
+  }
+}
