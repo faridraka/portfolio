@@ -164,25 +164,30 @@ onMounted(() => {
         if (desc) hover.to(desc, { color: "rgba(255, 255, 255, 0.85)" }, 0);
 
         let sweep: ReturnType<typeof gsap.timeline> | undefined;
-        if (shine) {
-          sweep = gsap.timeline({ paused: true }).fromTo(
+        if (shine) gsap.set(shine, { autoAlpha: 0, skewX: -15 }); // Contact: -12
+
+        const playShine = () => {
+          if (!shine) return;
+          gsap.fromTo(
             shine,
-            { xPercent: 0, skewX: -12 },
+            { x: -shine.offsetWidth * 1.5, autoAlpha: 1 },
             {
-              xPercent: 300,
-              skewX: -12,
-              duration: 1,
+              x: card.offsetWidth + shine.offsetWidth,
+              autoAlpha: 1,
+              duration: 0.8, // Contact: 1
               ease: "power2.inOut",
+              overwrite: true,
+              onComplete: () => {
+                gsap.set(shine, { autoAlpha: 0 });
+              },
             },
           );
-        }
+        };
 
         const enter = () => {
-          // Re-read the current theme colours before playing so the reverse
-          // lands on the right values after a light/dark switch.
           if (hover.progress() === 0) hover.invalidate();
           hover.play();
-          sweep?.restart();
+          playShine();
         };
         const leave = () => hover.reverse();
 
@@ -197,7 +202,7 @@ onMounted(() => {
           card.removeEventListener("focusin", enter);
           card.removeEventListener("focusout", leave);
           hover.kill();
-          sweep?.kill();
+          if (shine) gsap.killTweensOf(shine);
         });
       });
 
@@ -242,18 +247,18 @@ definePageMeta({ key: "contact" });
         ></a>
 
         <div
-          class="card-shine pointer-events-none absolute top-0 -left-full z-10 h-full w-1/2 bg-gradient-to-r from-transparent to-white opacity-20"
+          class="card-shine pointer-events-none absolute top-0 left-0 z-10 h-full w-1/2 bg-linear-to-r from-transparent to-white/20"
           aria-hidden="true"
         />
 
         <div
-          class="card-gradient absolute inset-0 bg-gradient-to-br opacity-0"
+          class="card-gradient absolute inset-0 bg-linear-to-br opacity-0"
           :class="emailCard.gradient"
           aria-hidden="true"
         />
 
         <div
-          class="relative z-20 flex h-full min-h-[240px] flex-col justify-between p-5 sm:min-h-[320px] sm:p-8 md:p-10"
+          class="relative z-20 flex h-full min-h-60 flex-col justify-between p-5 sm:min-h-80 sm:p-8 md:p-10"
         >
           <div class="flex items-start justify-between">
             <div
@@ -313,19 +318,19 @@ definePageMeta({ key: "contact" });
         ></a>
 
         <div
-          class="card-gradient absolute inset-0 bg-gradient-to-br opacity-0"
+          class="card-gradient absolute inset-0 bg-linear-to-br opacity-0"
           :class="item.gradient"
           aria-hidden="true"
         />
 
         <div
-          class="relative z-20 flex h-full min-h-[180px] flex-col justify-between p-6"
+          class="relative z-20 flex h-full min-h-45 flex-col justify-between p-6"
         >
           <div class="mb-4 flex items-start justify-between">
             <UIcon :name="item.icon" class="card-icon size-7 text-zinc-500" />
             <UIcon
               name="i-lucide-arrow-up-right"
-              class="card-arrow size-[18px] text-zinc-400 opacity-50"
+              class="card-arrow size-4.5 text-zinc-400 opacity-50"
             />
           </div>
 

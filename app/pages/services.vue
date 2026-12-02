@@ -76,22 +76,29 @@ onMounted(() => {
           if (line) hover.to(line, { scaleX: 1, duration: 0.7 }, 0);
 
           let sweep: ReturnType<typeof gsap.timeline> | undefined;
-          if (shine) {
-            sweep = gsap.timeline({ paused: true }).fromTo(
+          if (shine) gsap.set(shine, { autoAlpha: 0, skewX: -15 }); // Contact: -12
+
+          const playShine = () => {
+            if (!shine) return;
+            gsap.fromTo(
               shine,
-              { xPercent: 0, skewX: -15 },
+              { x: -shine.offsetWidth * 1.5, autoAlpha: 1 },
               {
-                xPercent: 280,
-                skewX: -15,
-                duration: 0.8,
-                ease: "power2.out",
+                x: card.offsetWidth + shine.offsetWidth,
+                autoAlpha: 1,
+                duration: 0.8, // Contact: 1
+                ease: "power2.inOut",
+                overwrite: true,
+                onComplete: () => {
+                  gsap.set(shine, { autoAlpha: 0 });
+                },
               },
             );
-          }
+          };
 
           const enter = () => {
             hover.play();
-            sweep?.restart();
+            playShine();
           };
           const leave = () => hover.reverse();
 
@@ -106,7 +113,7 @@ onMounted(() => {
             card.removeEventListener("focusin", enter);
             card.removeEventListener("focusout", leave);
             hover.kill();
-            sweep?.kill();
+            if (shine) gsap.killTweensOf(shine);
           });
         });
 
@@ -158,16 +165,14 @@ definePageMeta({ key: "services" });
           class="pointer-events-none absolute inset-0 z-10 overflow-hidden rounded-xl"
           aria-hidden="true"
         >
-          <div
-            class="service-shine absolute top-0 -left-full h-full w-[60%]"
-          ></div>
+          <div class="service-shine absolute top-0 left-0 h-full w-[60%]"></div>
         </div>
 
         <div class="relative z-20 flex h-full flex-col">
           <div
             class="service-icon mb-5 flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary dark:bg-primary/15"
           >
-            <UIcon :name="service.icon" class="size-[22px]" />
+            <UIcon :name="service.icon" class="size-5.5" />
           </div>
 
           <h3
@@ -175,7 +180,9 @@ definePageMeta({ key: "services" });
           >
             {{ service.title }}
           </h3>
-          <p class="mb-5 text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">
+          <p
+            class="mb-5 text-sm leading-relaxed text-zinc-500 dark:text-zinc-400"
+          >
             {{ service.desc }}
           </p>
 
@@ -193,7 +200,9 @@ definePageMeta({ key: "services" });
                   class="size-3 text-primary"
                 />
               </span>
-              <span class="text-xs font-medium text-zinc-600 dark:text-zinc-300">
+              <span
+                class="text-xs font-medium text-zinc-600 dark:text-zinc-300"
+              >
                 {{ feature }}
               </span>
             </li>
@@ -211,7 +220,7 @@ definePageMeta({ key: "services" });
         </div>
 
         <div
-          class="service-line absolute bottom-0 left-0 z-20 h-0.5 w-full origin-center scale-x-0 bg-gradient-to-r from-transparent via-primary to-transparent opacity-80"
+          class="service-line absolute bottom-0 left-0 z-20 h-0.5 w-full origin-center scale-x-0 bg-linear-to-r from-transparent via-primary to-transparent opacity-80"
           aria-hidden="true"
         ></div>
       </CardSpotlight>
