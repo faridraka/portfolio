@@ -32,14 +32,16 @@ useHead({
   htmlAttrs: { lang: () => head.value.htmlAttrs?.lang as string },
   link: () => head.value.link ?? [],
   meta: () => head.value.meta ?? [],
-  script: [
-    {
-      key: "contact-entrance",
-      tagPosition: "head",
-      innerHTML:
-        "if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('contact-entrance')}",
-    },
-  ],
+  script: import.meta.server
+    ? [
+        {
+          key: "contact-entrance",
+          tagPosition: "head",
+          innerHTML:
+            "if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('contact-entrance')}",
+        },
+      ]
+    : [],
 });
 
 const emailCard: ContactCard = {
