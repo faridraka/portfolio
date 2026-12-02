@@ -157,13 +157,28 @@ onMounted(() => {
           0,
         );
 
-        if (icon) hover.to(icon, { scale: 1.12, color: "#ffffff" }, 0);
+        const isEmail = card.dataset.accent === emailCard.value.accent;
+
+        if (icon)
+          hover.to(
+            icon,
+            { scale: 1.12, ...(isEmail ? {} : { color: "#ffffff" }) },
+            0,
+          );
         if (arrow)
-          hover.to(arrow, { x: 3, y: -3, opacity: 1, color: "#ffffff" }, 0);
+          hover.to(
+            arrow,
+            {
+              x: 3,
+              y: -3,
+              opacity: 1,
+              ...(isEmail ? {} : { color: "#ffffff" }),
+            },
+            0,
+          );
         if (title) hover.to(title, { color: "#ffffff" }, 0);
         if (desc) hover.to(desc, { color: "rgba(255, 255, 255, 0.85)" }, 0);
 
-        let sweep: ReturnType<typeof gsap.timeline> | undefined;
         if (shine) gsap.set(shine, { autoAlpha: 0, skewX: -15 }); // Contact: -12
 
         const playShine = () => {
