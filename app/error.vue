@@ -1,9 +1,18 @@
 <script setup lang="ts">
-import type { NuxtError } from '#app'
+import type { NuxtError } from "#app";
+
 const props = defineProps<{ error: NuxtError }>();
 
-const { t } = useI18n();
+const { t, locale, locales, setLocale } = useI18n();
+const route = useRoute();
 const localePath = useLocalePath();
+
+const prefix = route.path.split("/")[1];
+const codes = (locales.value as { code: string }[]).map((l) => l.code);
+
+if (codes.includes(prefix as string) && locale.value !== prefix) {
+  await setLocale(prefix as typeof locale.value);
+}
 
 const statusCode = computed(() => props.error?.statusCode ?? 404);
 const isNotFound = computed(() => statusCode.value === 404);
@@ -16,8 +25,14 @@ const lead = computed(() =>
   isNotFound.value ? t("Error.NotFoundLead") : t("Error.GenericLead"),
 );
 
+useSeoMeta({
+  title: () => `${statusCode.value} | ${heading.value}`,
+  description: () => lead.value,
+  robots: "noindex, nofollow",
+});
+
 useHead({
-  title: computed(() => `${heading.value}`),
+  htmlAttrs: { lang: () => locale.value },
 });
 
 function goHome() {
