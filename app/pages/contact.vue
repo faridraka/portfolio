@@ -14,7 +14,7 @@ interface ContactCard {
 }
 
 const { t, locale } = useI18n();
-const head = useLocaleHead({ dir: false, seo: true })
+const head = useLocaleHead({ dir: false, seo: true });
 
 useSeoMeta({
   title: () => t("Contact.Seo.Title"),
@@ -44,7 +44,7 @@ useHead({
     : [],
 });
 
-const emailCard: ContactCard = {
+const emailCard = computed<ContactCard>(() => ({
   id: "email",
   title: t("Contact.Email.Title"),
   desc: t("Contact.Email.Desc"),
@@ -54,9 +54,9 @@ const emailCard: ContactCard = {
   gradient: "from-red-900/80 via-red-800/70 to-red-600/80",
   accent: "rgba(239, 68, 68, 0.55)",
   glow: "rgba(255, 255, 255, 0.18)",
-};
+}));
 
-const socialCards: ContactCard[] = [
+const socialCards = computed<ContactCard[]>(() => [
   {
     id: "ig",
     title: "Instagram",
@@ -107,7 +107,7 @@ const socialCards: ContactCard[] = [
     accent: "rgba(16, 185, 129, 0.5)",
     glow: "rgba(255, 255, 255, 0.1)",
   },
-];
+]);
 
 const root = useTemplateRef<HTMLElement>("root");
 let mm: ReturnType<typeof gsap.matchMedia> | undefined;
@@ -132,77 +132,74 @@ onMounted(() => {
           "-=0.45",
         );
 
-      gsap.utils
-        .toArray<HTMLElement>("[data-card]", rootEl)
-        .forEach((card) => {
-          const lift = card.dataset.lift === "true";
-          const gradient = card.querySelector<HTMLElement>(".card-gradient");
-          const shine = card.querySelector<HTMLElement>(".card-shine");
-          const icon = card.querySelector<HTMLElement>(".card-icon");
-          const arrow = card.querySelector<HTMLElement>(".card-arrow");
-          const title = card.querySelector<HTMLElement>(".card-title");
-          const desc = card.querySelector<HTMLElement>(".card-desc");
+      gsap.utils.toArray<HTMLElement>("[data-card]", rootEl).forEach((card) => {
+        const lift = card.dataset.lift === "true";
+        const gradient = card.querySelector<HTMLElement>(".card-gradient");
+        const shine = card.querySelector<HTMLElement>(".card-shine");
+        const icon = card.querySelector<HTMLElement>(".card-icon");
+        const arrow = card.querySelector<HTMLElement>(".card-arrow");
+        const title = card.querySelector<HTMLElement>(".card-title");
+        const desc = card.querySelector<HTMLElement>(".card-desc");
 
-          const hover = gsap.timeline({
-            paused: true,
-            defaults: { duration: 0.35, ease: "power2.out" },
-          });
-
-          if (gradient) hover.to(gradient, { autoAlpha: 1 }, 0);
-
-          hover.to(
-            card,
-            {
-              borderColor: card.dataset.accent,
-              ...(lift ? { y: -4 } : {}),
-            },
-            0,
-          );
-
-          if (icon) hover.to(icon, { scale: 1.12, color: "#ffffff" }, 0);
-          if (arrow)
-            hover.to(arrow, { x: 3, y: -3, opacity: 1, color: "#ffffff" }, 0);
-          if (title) hover.to(title, { color: "#ffffff" }, 0);
-          if (desc)
-            hover.to(desc, { color: "rgba(255, 255, 255, 0.85)" }, 0);
-
-          let sweep: ReturnType<typeof gsap.timeline> | undefined;
-          if (shine) {
-            sweep = gsap.timeline({ paused: true }).fromTo(
-              shine,
-              { xPercent: 0, skewX: -12 },
-              {
-                xPercent: 300,
-                skewX: -12,
-                duration: 1,
-                ease: "power2.inOut",
-              },
-            );
-          }
-
-          const enter = () => {
-            // Re-read the current theme colours before playing so the reverse
-            // lands on the right values after a light/dark switch.
-            if (hover.progress() === 0) hover.invalidate();
-            hover.play();
-            sweep?.restart();
-          };
-          const leave = () => hover.reverse();
-
-          card.addEventListener("mouseenter", enter);
-          card.addEventListener("mouseleave", leave);
-          card.addEventListener("focusin", enter);
-          card.addEventListener("focusout", leave);
-
-          cleanups.push(() => {
-            card.removeEventListener("mouseenter", enter);
-            card.removeEventListener("mouseleave", leave);
-            card.removeEventListener("focusin", enter);
-            card.removeEventListener("focusout", leave);
-            hover.kill();
-            sweep?.kill();
-          });
+        const hover = gsap.timeline({
+          paused: true,
+          defaults: { duration: 0.35, ease: "power2.out" },
         });
+
+        if (gradient) hover.to(gradient, { autoAlpha: 1 }, 0);
+
+        hover.to(
+          card,
+          {
+            borderColor: card.dataset.accent,
+            ...(lift ? { y: -4 } : {}),
+          },
+          0,
+        );
+
+        if (icon) hover.to(icon, { scale: 1.12, color: "#ffffff" }, 0);
+        if (arrow)
+          hover.to(arrow, { x: 3, y: -3, opacity: 1, color: "#ffffff" }, 0);
+        if (title) hover.to(title, { color: "#ffffff" }, 0);
+        if (desc) hover.to(desc, { color: "rgba(255, 255, 255, 0.85)" }, 0);
+
+        let sweep: ReturnType<typeof gsap.timeline> | undefined;
+        if (shine) {
+          sweep = gsap.timeline({ paused: true }).fromTo(
+            shine,
+            { xPercent: 0, skewX: -12 },
+            {
+              xPercent: 300,
+              skewX: -12,
+              duration: 1,
+              ease: "power2.inOut",
+            },
+          );
+        }
+
+        const enter = () => {
+          // Re-read the current theme colours before playing so the reverse
+          // lands on the right values after a light/dark switch.
+          if (hover.progress() === 0) hover.invalidate();
+          hover.play();
+          sweep?.restart();
+        };
+        const leave = () => hover.reverse();
+
+        card.addEventListener("mouseenter", enter);
+        card.addEventListener("mouseleave", leave);
+        card.addEventListener("focusin", enter);
+        card.addEventListener("focusout", leave);
+
+        cleanups.push(() => {
+          card.removeEventListener("mouseenter", enter);
+          card.removeEventListener("mouseleave", leave);
+          card.removeEventListener("focusin", enter);
+          card.removeEventListener("focusout", leave);
+          hover.kill();
+          sweep?.kill();
+        });
+      });
 
       return () => cleanups.forEach((fn) => fn());
     },
@@ -216,6 +213,8 @@ onBeforeUnmount(() => {
   mm?.revert();
   document.documentElement.classList.remove("contact-entrance");
 });
+
+definePageMeta({ key: "contact" });
 </script>
 
 <template>
@@ -268,10 +267,7 @@ onBeforeUnmount(() => {
             <div
               class="flex size-12 items-center justify-center rounded-full bg-white text-black shadow-sm dark:bg-white/10 dark:text-white"
             >
-              <UIcon
-                name="i-lucide-arrow-up-right"
-                class="card-arrow size-5"
-              />
+              <UIcon name="i-lucide-arrow-up-right" class="card-arrow size-5" />
             </div>
           </div>
 
