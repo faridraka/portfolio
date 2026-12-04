@@ -1,0 +1,94 @@
+{
+  "Dashboard": {
+    "Seo": {
+      "Title": "ダッシュボード",
+      "Description": "トラフィック、訪問者、デバイス、人気ページをリアルタイムで確認できます。"
+    },
+    "Eyebrow": "分析",
+    "Title": "ダッシュボード",
+    "Description": "サイトの訪問状況をリアルタイムで確認できます。トラフィック、デバイス、人気ページをまとめました。",
+    "Live": "ライブ",
+    "Refresh": "更新",
+    "Updated": "更新: {time}",
+    "Range": {
+      "Days": "{count}日間"
+    },
+    "Stats": {
+      "Views": "総閲覧数",
+      "Visitors": "ユニーク訪問者",
+      "Today": "今日の閲覧数",
+      "Average": "1日平均",
+      "ViewsHint": "選択した期間の合計",
+      "VisitorsHint": "日次ハッシュの異なり数",
+      "TodayHint": "UTCの深夜から",
+      "AverageHint": "1日あたりの閲覧数",
+      "Peak": "ピーク",
+      "PeakHint": "{date} · {count}回"
+    },
+    "Change": "前の期間との比較",
+    "New": "新規",
+    "Chart": {
+      "Title": "トラフィック推移",
+      "Description": "日別の閲覧数とユニーク訪問者",
+      "Views": "閲覧数",
+      "Visitors": "訪問者",
+      "Empty": "この期間の訪問はまだありません。",
+      "Aria": "日別の閲覧数とユニーク訪問者を示すトラフィックグラフ"
+    },
+    "Devices": {
+      "Title": "デバイス",
+      "Description": "訪問元の内訳",
+      "Empty": "デバイスデータはまだありません。",
+      "desktop": "デスクトップ",
+      "mobile": "モバイル",
+      "tablet": "タブレット",
+      "unknown": "不明"
+    },
+    "TopPages": {
+      "Title": "人気ページ",
+      "Description": "この期間の上位{count}ページ",
+      "Page": "ページ",
+      "Views": "閲覧数",
+      "Share": "割合",
+      "Empty": "ページ訪問はまだありません。",
+      "Visitors": "{count}人の訪問者"
+    },
+    "Recent": {
+      "Title": "最近の訪問",
+      "Description": "サイト全体の最新アクティビティ",
+      "Empty": "最近の訪問はありません。",
+      "Direct": "直接",
+      "Now": "たった今",
+      "Minute": "{n}分前",
+      "Hour": "{n}時間前",
+      "Day": "{n}日前"
+    },
+    "GitHub": {
+      "Title": "GitHub",
+      "Description": "オープンソースの活動とプロフィール",
+      "Repos": "リポジトリ",
+      "Followers": "フォロワー",
+      "Following": "フォロー中",
+      "View": "プロフィールを見る",
+      "Empty": "GitHubプロフィールを取得できません。",
+      "Updated": "更新: {date}",
+      "Stars": "スター{count}件",
+      "Contributions": "コントリビューション",
+      "ContributionsHint": "過去12か月のアクティビティ",
+      "ContributionsTotal": "過去1年間で{count}件のコントリビューション",
+      "ContributionNone": "{date}はコントリビューションなし",
+      "ContributionOne": "{date}に1件のコントリビューション",
+      "ContributionMany": "{date}に{count}件のコントリビューション",
+      "Less": "少ない",
+      "More": "多い"
+    },
+    "Setup": {
+      "Title": "分析データベースが未接続です",
+      "Description": ".env に Neon の接続文字列を追加し、Drizzle のマイグレーションを実行してください。訪問が記録されるとダッシュボードに反映されます。",
+      "Command": "マイグレーションを実行",
+      "Retry": "再試行",
+      "Docs": "セットアップガイド"
+    },
+    "Footer": "訪問者データは匿名です。IPアドレスは日次でハッシュ化され、保存されることはありません。"
+  }
+}

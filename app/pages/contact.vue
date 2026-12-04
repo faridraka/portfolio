@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import gsap from "gsap";
+import { usePageSeo } from "~/composable/usePageSeo";
 
 interface ContactCard {
   id: string;
@@ -16,22 +17,9 @@ interface ContactCard {
 const { t, locale } = useI18n();
 const head = useLocaleHead({ dir: false, seo: true });
 
-useSeoMeta({
-  title: () => t("Contact.Seo.Title"),
-  description: () => t("Contact.Seo.Description"),
-  ogTitle: () => t("Contact.Seo.Title"),
-  ogDescription: () => t("Contact.Seo.Description"),
-  ogType: "website",
-  ogLocale: () => locale.value,
-  twitterCard: "summary_large_image",
-  twitterTitle: () => t("Contact.Seo.Title"),
-  twitterDescription: () => t("Contact.Seo.Description"),
-});
+usePageSeo("Contact");
 
 useHead({
-  htmlAttrs: { lang: () => head.value.htmlAttrs?.lang as string },
-  link: () => head.value.link ?? [],
-  meta: () => head.value.meta ?? [],
   script: import.meta.server
     ? [
         {

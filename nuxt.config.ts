@@ -4,6 +4,15 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   modules: ["@nuxt/ui", "@nuxt/image", "@nuxtjs/i18n", "@vueuse/nuxt",],
   css: ["~/assets/css/main.css"],
+  runtimeConfig: {
+    databaseUrl: process.env.DATABASE_URL,
+    analyticsSalt: process.env.ANALYTICS_SALT,
+    githubToken: process.env.GITHUB_TOKEN,
+    githubUsername: process.env.GITHUB_USERNAME || "faridraka",
+    public: {
+      analyticsEnabled: process.env.NUXT_PUBLIC_ANALYTICS_ENABLED !== "false",
+    },
+  },
   icon: {
     clientBundle: {
       scan: true,
@@ -22,17 +31,17 @@ export default defineNuxtConfig({
       {
         code: "en",
         name: "English",
-        files: ["en/nav.json", "en/error.json", 'en/contact.json', 'en/services.json', 'en/about.json'],
+        files: ["en/nav.json", "en/error.json", 'en/contact.json', 'en/services.json', 'en/about.json', 'en/dashboard.json'],
       },
       {
         code: "id",
         name: "Indonesian",
-        files: ["id/nav.json", "id/error.json", 'id/contact.json', 'id/services.json', 'id/about.json'],
+        files: ["id/nav.json", "id/error.json", 'id/contact.json', 'id/services.json', 'id/about.json', 'id/dashboard.json'],
       },
       {
         code: "ja",
         name: "日本語",
-        files: ["ja/nav.json", "ja/error.json", 'ja/contact.json', 'ja/services.json', 'ja/about.json'],
+        files: ["ja/nav.json", "ja/error.json", 'ja/contact.json', 'ja/services.json', 'ja/about.json', 'ja/dashboard.json'],
       },
     ],
   },

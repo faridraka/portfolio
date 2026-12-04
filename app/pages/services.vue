@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import gsap from "gsap";
+import { usePageSeo } from "~/composable/usePageSeo";
 
 const { t, tm, rt } = useI18n();
 const localePath = useLocalePath();
@@ -28,12 +29,7 @@ const services = computed<Service[]>(() =>
   })),
 );
 
-useSeoMeta({
-  title: () => t("Services.Seo.Title"),
-  description: () => t("Services.Seo.Description"),
-  ogTitle: () => t("Services.Seo.Title"),
-  ogDescription: () => t("Services.Seo.Description"),
-});
+usePageSeo("Services");
 
 const root = useTemplateRef<HTMLElement>("root");
 let mm: ReturnType<typeof gsap.matchMedia> | undefined;

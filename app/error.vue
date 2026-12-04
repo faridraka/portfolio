@@ -26,8 +26,7 @@ const lead = computed(() =>
 );
 
 useSeoMeta({
-  title: () => `${statusCode.value} | ${heading.value}`,
-  description: () => lead.value,
+  title: () => `${statusCode.value} | ${heading.value} | ${SITE_NAME}`,
   robots: "noindex, nofollow",
 });
 

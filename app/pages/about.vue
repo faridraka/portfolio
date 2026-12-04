@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { getExperiences } from '#shared/data/experiences';
 import gsap from "gsap";
+import { usePageSeo } from '~/composable/usePageSeo';
 
 const { t, locale } = useI18n();
 const localePath = useLocalePath();
@@ -24,12 +25,7 @@ const education = computed(() =>
   })),
 );
 
-useSeoMeta({
-  title: () => t("About.Seo.Title"),
-  description: () => t("About.Seo.Description"),
-  ogTitle: () => t("About.Seo.Title"),
-  ogDescription: () => t("About.Seo.Description"),
-});
+usePageSeo("About")
 
 const root = useTemplateRef<HTMLElement>("root");
 let mm: ReturnType<typeof gsap.matchMedia> | undefined;

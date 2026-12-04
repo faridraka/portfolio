@@ -20,6 +20,32 @@ yarn install
 bun install
 ```
 
+## Dashboard analytics
+
+The `/dashboard` page reads visit data from Neon Postgres through Drizzle ORM.
+
+1. Copy `.env.example` to `.env` and fill in `DATABASE_URL`.
+2. Generate the SQL migration after schema changes:
+
+   ```bash
+   npm run db:generate
+   ```
+
+3. Apply migrations to Neon:
+
+   ```bash
+   npm run db:migrate
+   ```
+
+4. Start the app. Visits are recorded automatically by
+   `app/plugins/analytics.client.ts` through `POST /api/analytics/visit`.
+
+Schema: `server/database/schema.ts` (table `analytics_visits`).
+Dashboard endpoint: `server/api/dashboard/summary.get.ts`.
+GitHub endpoint: `server/api/dashboard/github.get.ts`.
+
+Useful scripts: `db:generate`, `db:migrate`, `db:push`, `db:studio`.
+
 ## Development Server
 
 Start the development server on `http://localhost:3000`:

@@ -1,0 +1,94 @@
+{
+  "Dashboard": {
+    "Seo": {
+      "Title": "Dashboard",
+      "Description": "A live look at traffic, visitors, devices, and the pages people visit most."
+    },
+    "Eyebrow": "Analytics",
+    "Title": "Dashboard",
+    "Description": "A live look at how people explore this site — traffic, devices, and the pages that matter.",
+    "Live": "Live",
+    "Refresh": "Refresh",
+    "Updated": "Updated {time}",
+    "Range": {
+      "Days": "{count} days"
+    },
+    "Stats": {
+      "Views": "Total views",
+      "Visitors": "Unique visitors",
+      "Today": "Views today",
+      "Average": "Daily average",
+      "ViewsHint": "Across the selected period",
+      "VisitorsHint": "Distinct daily hashes",
+      "TodayHint": "Since midnight UTC",
+      "AverageHint": "Views per day",
+      "Peak": "Peak",
+      "PeakHint": "{date} · {count} views"
+    },
+    "Change": "vs previous period",
+    "New": "New",
+    "Chart": {
+      "Title": "Traffic trend",
+      "Description": "Daily views and unique visitors",
+      "Views": "Views",
+      "Visitors": "Visitors",
+      "Empty": "No visits in this period yet.",
+      "Aria": "Daily traffic chart showing views and unique visitors"
+    },
+    "Devices": {
+      "Title": "Device split",
+      "Description": "Where visits come from",
+      "Empty": "No device data yet.",
+      "desktop": "Desktop",
+      "mobile": "Mobile",
+      "tablet": "Tablet",
+      "unknown": "Unknown"
+    },
+    "TopPages": {
+      "Title": "Most visited pages",
+      "Description": "Top {count} pages in this period",
+      "Page": "Page",
+      "Views": "Views",
+      "Share": "Share",
+      "Empty": "No page visits recorded yet.",
+      "Visitors": "{count} visitors"
+    },
+    "Recent": {
+      "Title": "Recent visits",
+      "Description": "Latest activity across the site",
+      "Empty": "No recent visits.",
+      "Direct": "Direct",
+      "Now": "just now",
+      "Minute": "{n}m ago",
+      "Hour": "{n}h ago",
+      "Day": "{n}d ago"
+    },
+    "GitHub": {
+      "Title": "GitHub",
+      "Description": "Open-source activity and profile",
+      "Repos": "Repos",
+      "Followers": "Followers",
+      "Following": "Following",
+      "View": "View profile",
+      "Empty": "GitHub profile is unavailable right now.",
+      "Updated": "Updated {date}",
+      "Stars": "{count} stars",
+      "Contributions": "Contributions",
+      "ContributionsHint": "Last 12 months of activity",
+      "ContributionsTotal": "{count} contributions in the last year",
+      "ContributionNone": "No contributions on {date}",
+      "ContributionOne": "1 contribution on {date}",
+      "ContributionMany": "{count} contributions on {date}",
+      "Less": "Less",
+      "More": "More"
+    },
+    "Setup": {
+      "Title": "Analytics database is not connected",
+      "Description": "Add your Neon connection string to .env, then run the Drizzle migration. The dashboard will fill up as visits are recorded.",
+      "Command": "Run the migration",
+      "Retry": "Try again",
+      "Docs": "Setup guide"
+    },
+    "Footer": "Visitor data is anonymous. IP addresses are hashed daily and never stored."
+  }
+}

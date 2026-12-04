@@ -1,0 +1,94 @@
+{
+  "Dashboard": {
+    "Seo": {
+      "Title": "Dasbor",
+      "Description": "Gambaran langsung lalu lintas, pengunjung, perangkat, dan halaman yang paling sering dibuka."
+    },
+    "Eyebrow": "Analitik",
+    "Title": "Dasbor",
+    "Description": "Gambaran langsung bagaimana orang menjelajahi situs ini: lalu lintas, perangkat, dan halaman yang paling berarti.",
+    "Live": "Langsung",
+    "Refresh": "Muat ulang",
+    "Updated": "Diperbarui {time}",
+    "Range": {
+      "Days": "{count} hari"
+    },
+    "Stats": {
+      "Views": "Total kunjungan",
+      "Visitors": "Pengunjung unik",
+      "Today": "Kunjungan hari ini",
+      "Average": "Rata-rata harian",
+      "ViewsHint": "Sepanjang periode terpilih",
+      "VisitorsHint": "Hash harian yang berbeda",
+      "TodayHint": "Sejak tengah malam UTC",
+      "AverageHint": "Kunjungan per hari",
+      "Peak": "Puncak",
+      "PeakHint": "{date} · {count} kunjungan"
+    },
+    "Change": "dibanding periode sebelumnya",
+    "New": "Baru",
+    "Chart": {
+      "Title": "Tren kunjungan",
+      "Description": "Kunjungan dan pengunjung unik per hari",
+      "Views": "Kunjungan",
+      "Visitors": "Pengunjung",
+      "Empty": "Belum ada kunjungan pada periode ini.",
+      "Aria": "Grafik lalu lintas harian yang menampilkan kunjungan dan pengunjung unik"
+    },
+    "Devices": {
+      "Title": "Perangkat",
+      "Description": "Asal kunjungan",
+      "Empty": "Belum ada data perangkat.",
+      "desktop": "Desktop",
+      "mobile": "Seluler",
+      "tablet": "Tablet",
+      "unknown": "Tidak diketahui"
+    },
+    "TopPages": {
+      "Title": "Halaman terpopuler",
+      "Description": "{count} halaman teratas pada periode ini",
+      "Page": "Halaman",
+      "Views": "Kunjungan",
+      "Share": "Porsi",
+      "Empty": "Belum ada kunjungan halaman.",
+      "Visitors": "{count} pengunjung"
+    },
+    "Recent": {
+      "Title": "Kunjungan terbaru",
+      "Description": "Aktivitas terakhir di seluruh situs",
+      "Empty": "Belum ada kunjungan terbaru.",
+      "Direct": "Langsung",
+      "Now": "baru saja",
+      "Minute": "{n}m lalu",
+      "Hour": "{n}j lalu",
+      "Day": "{n}h lalu"
+    },
+    "GitHub": {
+      "Title": "GitHub",
+      "Description": "Aktivitas open-source dan profil",
+      "Repos": "Repositori",
+      "Followers": "Pengikut",
+      "Following": "Mengikuti",
+      "View": "Lihat profil",
+      "Empty": "Profil GitHub tidak tersedia saat ini.",
+      "Updated": "Diperbarui {date}",
+      "Stars": "{count} bintang",
+      "Contributions": "Kontribusi",
+      "ContributionsHint": "Aktivitas 12 bulan terakhir",
+      "ContributionsTotal": "{count} kontribusi dalam setahun terakhir",
+      "ContributionNone": "Tidak ada kontribusi pada {date}",
+      "ContributionOne": "1 kontribusi pada {date}",
+      "ContributionMany": "{count} kontribusi pada {date}",
+      "Less": "Sedikit",
+      "More": "Banyak"
+    },
+    "Setup": {
+      "Title": "Database analitik belum terhubung",
+      "Description": "Tambahkan connection string Neon ke .env, lalu jalankan migrasi Drizzle. Dasbor akan terisi saat kunjungan tercatat.",
+      "Command": "Jalankan migrasi",
+      "Retry": "Coba lagi",
+      "Docs": "Panduan setup"
+    },
+    "Footer": "Data pengunjung bersifat anonim. Alamat IP di-hash setiap hari dan tidak pernah disimpan."
+  }
+}
