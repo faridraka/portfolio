@@ -243,7 +243,11 @@ async function refreshAll() {
   await Promise.all([refreshSummary(), refreshGithub()]);
 }
 
-definePageMeta({ key: "dashboard" });
+definePageMeta({
+  key: "dashboard",
+  scrollToTop: (to, from) =>
+    String(to.name).split("___")[0] !== String(from.name).split("___")[0],
+});
 </script>
 
 <template>
@@ -784,9 +788,7 @@ definePageMeta({ key: "dashboard" });
                 </p>
               </div>
 
-              <DashboardContributionGraph
-                :days="github.contributions.days"
-              />
+              <DashboardContributionGraph :days="github.contributions.days" />
             </div>
           </div>
 

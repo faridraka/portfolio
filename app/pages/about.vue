@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { getExperiences } from '#shared/data/experiences';
+import { getExperiences } from "#shared/data/experiences";
 import gsap from "gsap";
-import { usePageSeo } from '~/composable/usePageSeo';
+import { usePageSeo } from "~/composable/usePageSeo";
 
 const { t, locale } = useI18n();
 const localePath = useLocalePath();
@@ -25,7 +25,7 @@ const education = computed(() =>
   })),
 );
 
-usePageSeo("About")
+usePageSeo("About");
 
 const root = useTemplateRef<HTMLElement>("root");
 let mm: ReturnType<typeof gsap.matchMedia> | undefined;
@@ -65,7 +65,11 @@ onBeforeUnmount(() => {
   mm?.revert();
 });
 
-definePageMeta({ key: "about" });
+definePageMeta({
+  key: "about",
+  scrollToTop: (to, from) =>
+    String(to.name).split("___")[0] !== String(from.name).split("___")[0],
+});
 </script>
 
 <template>
@@ -112,20 +116,20 @@ definePageMeta({ key: "about" });
         <p
           class="mt-2 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-sm text-muted sm:text-base"
         >
-          <span>{{ t('About.Role') }}</span>
+          <span>{{ t("About.Role") }}</span>
           <span
             class="hidden text-zinc-300 sm:inline dark:text-zinc-700"
             aria-hidden="true"
             >|</span
           >
-          <span>{{ t('About.RoleExtra') }}</span>
+          <span>{{ t("About.RoleExtra") }}</span>
         </p>
 
         <span
           class="mt-3 inline-flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-400"
         >
           <UIcon name="i-lucide-map-pin" class="size-4 shrink-0 text-primary" />
-          {{ t('About.Location') }}
+          {{ t("About.Location") }}
         </span>
 
         <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -136,7 +140,7 @@ definePageMeta({ key: "about" });
             href="/cv/Farid-Raka-Pratama-Cv.pdf"
             download
           >
-            {{ t('About.DownloadCv') }}
+            {{ t("About.DownloadCv") }}
           </UButton>
           <UButton
             size="lg"
@@ -145,7 +149,7 @@ definePageMeta({ key: "about" });
             icon="i-lucide-send"
             :to="localePath('/contact')"
           >
-            {{ t('About.Contact') }}
+            {{ t("About.Contact") }}
           </UButton>
         </div>
       </div>
@@ -170,10 +174,10 @@ definePageMeta({ key: "about" });
           class="max-w-4xl space-y-4 text-sm leading-relaxed text-zinc-600 sm:text-base dark:text-zinc-400"
         >
           <p>
-            {{ t('About.Background.P1') }}
+            {{ t("About.Background.P1") }}
           </p>
           <p>
-            {{ t('About.Background.P2') }}
+            {{ t("About.Background.P2") }}
           </p>
         </div>
       </div>
@@ -317,7 +321,9 @@ definePageMeta({ key: "about" });
               <div
                 class="rounded-xl border border-zinc-100 bg-zinc-50 p-3.5 dark:border-zinc-800 dark:bg-zinc-900/60"
               >
-                <p class="text-xs text-muted">{{ t('About.Education.Degree') }}</p>
+                <p class="text-xs text-muted">
+                  {{ t("About.Education.Degree") }}
+                </p>
                 <p class="mt-0.5 text-sm font-medium text-highlighted">
                   {{ item.degree }}
                 </p>
@@ -325,7 +331,9 @@ definePageMeta({ key: "about" });
               <div
                 class="rounded-xl border border-zinc-100 bg-zinc-50 p-3.5 dark:border-zinc-800 dark:bg-zinc-900/60"
               >
-                <p class="text-xs text-muted">{{ t('About.Education.Result') }}</p>
+                <p class="text-xs text-muted">
+                  {{ t("About.Education.Result") }}
+                </p>
                 <p class="mt-0.5 text-sm font-medium text-highlighted">
                   {{ item.result }}
                 </p>

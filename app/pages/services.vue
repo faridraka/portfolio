@@ -123,7 +123,11 @@ onBeforeUnmount(() => {
   mm?.revert();
 });
 
-definePageMeta({ key: "services" });
+definePageMeta({
+  key: "services",
+  scrollToTop: (to, from) =>
+    String(to.name).split("___")[0] !== String(from.name).split("___")[0],
+});
 </script>
 
 <template>

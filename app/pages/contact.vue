@@ -222,7 +222,11 @@ onBeforeUnmount(() => {
   document.documentElement.classList.remove("contact-entrance");
 });
 
-definePageMeta({ key: "contact" });
+definePageMeta({
+  key: "contact",
+  scrollToTop: (to, from) =>
+    String(to.name).split("___")[0] !== String(from.name).split("___")[0],
+});
 </script>
 
 <template>
