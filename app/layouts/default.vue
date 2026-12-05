@@ -2,4 +2,6 @@
   <Sidebar>
     <slot />
   </Sidebar>
+
+  <ScrollToTop />
 </template>

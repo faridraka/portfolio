@@ -8,6 +8,39 @@ const localePath = useLocalePath();
 
 const experiences = computed(() => getExperiences(locale.value));
 
+const timelineSection = useTemplateRef<HTMLElement>("timelineSection");
+const activeStep = ref(0);
+
+let scrollFrame = 0;
+
+function updateActiveStep() {
+  const section = timelineSection.value;
+  if (!section) return;
+
+  const items = section.querySelectorAll<HTMLElement>('[data-slot="item"]');
+  if (!items.length) return;
+
+  const triggerLine = window.innerHeight * 0.5;
+  let nextStep = 0;
+
+  items.forEach((item, index) => {
+    if (item.getBoundingClientRect().top <= triggerLine) {
+      nextStep = index;
+    }
+  });
+
+  activeStep.value = nextStep;
+}
+
+function scheduleActiveStep() {
+  if (scrollFrame) return;
+
+  scrollFrame = requestAnimationFrame(() => {
+    scrollFrame = 0;
+    updateActiveStep();
+  });
+}
+
 const educationMeta = [
   { value: "cakrawala", icon: "i-lucide-graduation-cap" },
   { value: "smkn1", icon: "i-lucide-school" },
@@ -63,6 +96,18 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   mm?.revert();
+});
+
+onMounted(() => {
+  updateActiveStep();
+  window.addEventListener("scroll", scheduleActiveStep, { passive: true });
+  window.addEventListener("resize", scheduleActiveStep);
+});
+
+onBeforeUnmount(() => {
+  window.removeEventListener("scroll", scheduleActiveStep);
+  window.removeEventListener("resize", scheduleActiveStep);
+  if (scrollFrame) cancelAnimationFrame(scrollFrame);
 });
 
 definePageMeta({
@@ -184,6 +229,7 @@ definePageMeta({
     </section>
 
     <section
+      ref="timelineSection"
       data-reveal="section"
       class="mt-14 sm:mt-16"
       aria-label="Work experience"
@@ -196,8 +242,8 @@ definePageMeta({
       />
 
       <UTimeline
+        v-model="activeStep"
         :items="experiences"
-        :default-value="0"
         size="lg"
         class="mt-7"
         :ui="{
@@ -205,8 +251,10 @@ definePageMeta({
           item: 'gap-4',
           container: 'pt-0.5',
           wrapper: 'pb-9 max-w-4xl',
-          separator: 'w-px bg-zinc-200 dark:bg-zinc-800',
-          indicator: 'ring-1 ring-zinc-200 shadow-sm dark:ring-zinc-700',
+          separator:
+            'w-px bg-zinc-200 transition-colors duration-300 motion-reduce:transition-none dark:bg-zinc-800',
+          indicator:
+            'ring-1 ring-zinc-200 shadow-sm transition-colors duration-300 motion-reduce:transition-none dark:ring-zinc-700',
         }"
       >
         <template #date="{ item }">
