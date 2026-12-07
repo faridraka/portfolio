@@ -30,18 +30,21 @@ export default defineNuxtConfig({
     locales: [
       {
         code: "en",
+        language: "en",
         name: "English",
-        files: ["en/nav.json", "en/error.json", 'en/contact.json', 'en/services.json', 'en/about.json', 'en/dashboard.json'],
+        files: ["en/nav.json", "en/error.json", 'en/contact.json', 'en/services.json', 'en/about.json', 'en/dashboard.json', 'en/achievements.json'],
       },
       {
         code: "id",
+        language: "id",
         name: "Indonesian",
-        files: ["id/nav.json", "id/error.json", 'id/contact.json', 'id/services.json', 'id/about.json', 'id/dashboard.json'],
+        files: ["id/nav.json", "id/error.json", 'id/contact.json', 'id/services.json', 'id/about.json', 'id/dashboard.json', 'id/achievements.json'],
       },
       {
         code: "ja",
+        language: "ja",
         name: "日本語",
-        files: ["ja/nav.json", "ja/error.json", 'ja/contact.json', 'ja/services.json', 'ja/about.json', 'ja/dashboard.json'],
+        files: ["ja/nav.json", "ja/error.json", 'ja/contact.json', 'ja/services.json', 'ja/about.json', 'ja/dashboard.json', 'ja/achievements.json'],
       },
     ],
   },

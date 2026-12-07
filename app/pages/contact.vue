@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import gsap from "gsap";
-import { usePageSeo } from "~/composable/usePageSeo";
+import { usePageSeo } from "~/composables/usePageSeo";
 
 interface ContactCard {
   id: string;

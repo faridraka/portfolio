@@ -5,7 +5,7 @@ import type {
   GitHubProfile,
   TopPage,
 } from "#shared/types/dashboard";
-import { usePageSeo } from "~/composable/usePageSeo";
+import { usePageSeo } from "~/composables/usePageSeo";
 
 type Range = 7 | 30 | 90;
 type TopPageRow = TopPage & { rank: number };

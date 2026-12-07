@@ -1,0 +1,45 @@
+{
+  "Achievements": {
+    "Title": "実績",
+    "Description": "これまでの学習の過程で得た認定資格、コース、インターンシップ、マイルストーンをまとめました。",
+    "SearchPlaceholder": "実績を検索...",
+    "Filter": "フィルター",
+    "All": "すべて",
+    "Categories": {
+      "certification": "認定資格",
+      "course": "コース",
+      "competition": "コンペティション",
+      "internship": "インターンシップ",
+      "event": "イベント",
+      "award": "賞"
+    },
+    "Issued": "発行日",
+    "Verified": "確認済み",
+    "ViewDetail": "詳細を見る",
+    "NoResults": "実績が見つかりません",
+    "NoResultsDescription": "別のキーワードまたはカテゴリをお試しください。",
+    "ClearFilters": "フィルターをクリア",
+    "Detail": {
+      "Back": "戻る",
+      "Breadcrumb": "実績",
+      "CredentialId": "クレデンシャルID",
+      "Description": "この実績について",
+      "Skills": "スキル・コンピテンシー",
+      "Topics": "学習トピック",
+      "Tools": "ツール・技術",
+      "Outcomes": "学習成果",
+      "Verify": "クレデンシャルを確認",
+      "OpenFile": "証明書を開く",
+      "Enlarge": "クリックして拡大",
+      "Close": "プレビューを閉じる",
+      "CertificateAlt": "{name} の証明書",
+      "NotFound": "実績が見つかりません",
+      "NotFoundDescription": "お探しの実績は存在しないか、移動されました。",
+      "BackToList": "実績一覧に戻る"
+    },
+    "Seo": {
+      "Title": "実績",
+      "Description": "ネットワーク、Linux、Web開発、AI分野の認定資格、コース、インターンシップ、学習のマイルストーン。"
+    }
+  }
+}

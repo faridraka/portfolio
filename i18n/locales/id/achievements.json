@@ -1,0 +1,45 @@
+{
+  "Achievements": {
+    "Title": "Pencapaian",
+    "Description": "Kumpulan sertifikasi, kursus, magang, dan tonggak pencapaian selama perjalanan belajar saya.",
+    "SearchPlaceholder": "Cari pencapaian...",
+    "Filter": "Filter",
+    "All": "Semua",
+    "Categories": {
+      "certification": "Sertifikasi",
+      "course": "Kursus",
+      "competition": "Kompetisi",
+      "internship": "Magang",
+      "event": "Acara",
+      "award": "Penghargaan"
+    },
+    "Issued": "Diterbitkan",
+    "Verified": "Terverifikasi",
+    "ViewDetail": "Lihat detail",
+    "NoResults": "Pencapaian tidak ditemukan",
+    "NoResultsDescription": "Coba kata kunci atau kategori lain.",
+    "ClearFilters": "Hapus filter",
+    "Detail": {
+      "Back": "Kembali",
+      "Breadcrumb": "Pencapaian",
+      "CredentialId": "ID Kredensial",
+      "Description": "Tentang pencapaian ini",
+      "Skills": "Keahlian & Kompetensi",
+      "Topics": "Topik yang Dipelajari",
+      "Tools": "Alat & Teknologi",
+      "Outcomes": "Hasil Pembelajaran",
+      "Verify": "Verifikasi Kredensial",
+      "OpenFile": "Buka sertifikat",
+      "Enlarge": "Klik untuk memperbesar",
+      "Close": "Tutup pratinjau",
+      "CertificateAlt": "Sertifikat untuk {name}",
+      "NotFound": "Pencapaian tidak ditemukan",
+      "NotFoundDescription": "Pencapaian yang Anda cari tidak ada atau telah dipindahkan.",
+      "BackToList": "Kembali ke pencapaian"
+    },
+    "Seo": {
+      "Title": "Pencapaian",
+      "Description": "Sertifikasi, kursus, magang, dan tonggak pembelajaran di bidang jaringan, Linux, pengembangan web, dan AI."
+    }
+  }
+}

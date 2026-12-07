@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { getExperiences } from "#shared/data/experiences";
 import gsap from "gsap";
-import { usePageSeo } from "~/composable/usePageSeo";
+import { usePageSeo } from "~/composables/usePageSeo";
 
 const { t, locale } = useI18n();
 const localePath = useLocalePath();

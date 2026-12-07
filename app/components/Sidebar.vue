@@ -91,7 +91,7 @@ const items = computed<NavigationMenuItem[]>(() => [
             icon="i-lucide-x"
             color="neutral"
             variant="ghost"
-            class="absolute end-0 top-0 lg:hidden"
+            class="absolute inset-e-0 top-0 lg:hidden"
             aria-label="Close navigation"
             @click="close"
           />
@@ -152,9 +152,9 @@ const items = computed<NavigationMenuItem[]>(() => [
         />
       </header>
 
-      <div class="flex-1 px-4 py-8 sm:px-6 md:py-10 lg:px-12 lg:py-16">
+      <main class="flex-1 px-4 py-8 sm:px-6 md:py-10 lg:px-12 lg:py-16">
         <slot />
-      </div>
+      </main>
     </div>
   </div>
 </template>

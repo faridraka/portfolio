@@ -1,0 +1,45 @@
+{
+  "Achievements": {
+    "Title": "Achievements",
+    "Description": "A collection of certifications, courses, internships, and milestones from my learning journey.",
+    "SearchPlaceholder": "Search achievements...",
+    "Filter": "Filter",
+    "All": "All",
+    "Categories": {
+      "certification": "Certification",
+      "course": "Course",
+      "competition": "Competition",
+      "internship": "Internship",
+      "event": "Event",
+      "award": "Award"
+    },
+    "Issued": "Issued",
+    "Verified": "Verified",
+    "ViewDetail": "View details",
+    "NoResults": "No achievements found",
+    "NoResultsDescription": "Try a different keyword or category.",
+    "ClearFilters": "Clear filters",
+    "Detail": {
+      "Back": "Back",
+      "Breadcrumb": "Achievements",
+      "CredentialId": "Credential ID",
+      "Description": "About this achievement",
+      "Skills": "Skills & Competencies",
+      "Topics": "Topics Covered",
+      "Tools": "Tools & Technology",
+      "Outcomes": "Learning Outcomes",
+      "Verify": "Verify Credential",
+      "OpenFile": "Open certificate",
+      "Enlarge": "Click to enlarge",
+      "Close": "Close preview",
+      "CertificateAlt": "Certificate for {name}",
+      "NotFound": "Achievement not found",
+      "NotFoundDescription": "The achievement you are looking for does not exist or has been moved.",
+      "BackToList": "Back to achievements"
+    },
+    "Seo": {
+      "Title": "Achievements",
+      "Description": "Certifications, courses, internships, and learning milestones in networking, Linux, web development, and AI."
+    }
+  }
+}
