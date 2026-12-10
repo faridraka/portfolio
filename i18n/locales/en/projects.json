@@ -1,0 +1,44 @@
+{
+  "Projects": {
+    "Title": "Projects",
+    "Description": "A selection of products, experiments, and systems I have designed and built.",
+    "SearchPlaceholder": "Search projects...",
+    "Filter": "Filter",
+    "All": "All",
+    "Roles": {
+      "cloud": "Cloud",
+      "fullstack": "Fullstack",
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "mobile": "Mobile",
+      "data": "Data"
+    },
+    "Year": "Year",
+    "Role": "Role",
+    "ViewDetail": "View details",
+    "NoResults": "No projects found",
+    "NoResultsDescription": "Try another keyword or role.",
+    "ClearFilters": "Clear filters",
+    "Detail": {
+      "Back": "Back",
+      "Breadcrumb": "Projects",
+      "Overview": "Overview",
+      "TechStack": "Tech Stack",
+      "WhatIDid": "What I Did",
+      "Outcomes": "Outcomes",
+      "Gallery": "Project gallery",
+      "ImageAlt": "{name} — image {index}",
+      "Enlarge": "Click to enlarge",
+      "Close": "Close preview",
+      "ViewRepo": "View repository",
+      "ViewLive": "Live demo",
+      "NotFound": "Project not found",
+      "NotFoundDescription": "The project you are looking for does not exist or has been moved.",
+      "BackToList": "Back to projects"
+    },
+    "Seo": {
+      "Title": "Projects",
+      "Description": "Cloud, fullstack, backend, and frontend projects built with modern tools and a focus on real-world impact."
+    }
+  }
+}

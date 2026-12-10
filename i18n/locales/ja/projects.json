@@ -1,0 +1,44 @@
+{
+  "Projects": {
+    "Title": "プロジェクト",
+    "Description": "これまでに設計・開発したプロダクト、実験、システムをまとめました。",
+    "SearchPlaceholder": "プロジェクトを検索...",
+    "Filter": "フィルター",
+    "All": "すべて",
+    "Roles": {
+      "cloud": "クラウド",
+      "fullstack": "フルスタック",
+      "backend": "バックエンド",
+      "frontend": "フロントエンド",
+      "mobile": "モバイル",
+      "data": "データ"
+    },
+    "Year": "年",
+    "Role": "役割",
+    "ViewDetail": "詳細を見る",
+    "NoResults": "プロジェクトが見つかりません",
+    "NoResultsDescription": "別のキーワードまたは役割をお試しください。",
+    "ClearFilters": "フィルターをクリア",
+    "Detail": {
+      "Back": "戻る",
+      "Breadcrumb": "プロジェクト",
+      "Overview": "概要",
+      "TechStack": "技術スタック",
+      "WhatIDid": "担当したこと",
+      "Outcomes": "成果",
+      "Gallery": "プロジェクトギャラリー",
+      "ImageAlt": "{name} — 画像 {index}",
+      "Enlarge": "クリックして拡大",
+      "Close": "プレビューを閉じる",
+      "ViewRepo": "リポジトリを見る",
+      "ViewLive": "ライブデモ",
+      "NotFound": "プロジェクトが見つかりません",
+      "NotFoundDescription": "お探しのプロジェクトは存在しないか、移動されました。",
+      "BackToList": "プロジェクト一覧に戻る"
+    },
+    "Seo": {
+      "Title": "プロジェクト",
+      "Description": "モダンなツールと実世界へのインパクトを重視して構築したクラウド、フルスタック、バックエンド、フロントエンドのプロジェクト。"
+    }
+  }
+}

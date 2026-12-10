@@ -1,0 +1,44 @@
+{
+  "Projects": {
+    "Title": "Proyek",
+    "Description": "Kumpulan produk, eksperimen, dan sistem yang telah saya rancang dan bangun.",
+    "SearchPlaceholder": "Cari proyek...",
+    "Filter": "Filter",
+    "All": "Semua",
+    "Roles": {
+      "cloud": "Cloud",
+      "fullstack": "Fullstack",
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "mobile": "Mobile",
+      "data": "Data"
+    },
+    "Year": "Tahun",
+    "Role": "Peran",
+    "ViewDetail": "Lihat detail",
+    "NoResults": "Proyek tidak ditemukan",
+    "NoResultsDescription": "Coba kata kunci atau peran lain.",
+    "ClearFilters": "Hapus filter",
+    "Detail": {
+      "Back": "Kembali",
+      "Breadcrumb": "Proyek",
+      "Overview": "Ringkasan",
+      "TechStack": "Tech Stack",
+      "WhatIDid": "Yang Saya Kerjakan",
+      "Outcomes": "Hasil",
+      "Gallery": "Galeri proyek",
+      "ImageAlt": "{name} — gambar {index}",
+      "Enlarge": "Klik untuk memperbesar",
+      "Close": "Tutup pratinjau",
+      "ViewRepo": "Lihat repository",
+      "ViewLive": "Demo langsung",
+      "NotFound": "Proyek tidak ditemukan",
+      "NotFoundDescription": "Proyek yang Anda cari tidak ada atau telah dipindahkan.",
+      "BackToList": "Kembali ke proyek"
+    },
+    "Seo": {
+      "Title": "Proyek",
+      "Description": "Proyek cloud, fullstack, backend, dan frontend yang dibangun dengan tools modern dan fokus pada dampak nyata."
+    }
+  }
+}
