@@ -1,0 +1,74 @@
+{
+  "Home": {
+    "Hero": {
+      "Greeting": "Hi, I'm Farid Raka Pratama",
+      "Location": "Based in Jakarta, Indonesia",
+      "Mode": "Onsite/Remote",
+      "Intro": "I'm a passionate software engineer with experience in building scalable web applications."
+    },
+    "Seo": {
+      "Title": "Backend Engineer",
+      "Description": "Portfolio of Farid Raka Pratama, a backend engineer with hands-on experience in Golang, gRPC, PostgreSQL, network infrastructure, and full-stack development."
+    },
+    "Explore": {
+      "Title": "Explore my work",
+      "Description": "A quick look at the projects, achievements, services, and live analytics behind this portfolio."
+    },
+    "Bento": {
+      "Projects": {
+        "Title": "Projects",
+        "Count": "{count} projects shipped",
+        "Desc": "Products and experiments built end to end.",
+        "More": "Browse all projects"
+      },
+      "About": {
+        "Title": "About me",
+        "Role": "Software engineer",
+        "Description": "I build reliable web products and the systems behind them."
+      },
+      "Achievements": {
+        "Title": "Achievements",
+        "Count": "{count} credentials",
+        "More": "See all achievements"
+      },
+      "Dashboard": {
+        "Title": "Dashboard",
+        "Sub": "Live analytics · last 30 days",
+        "Open": "Open dashboard",
+        "Stats": {
+          "Views": "Views",
+          "Projects": "Projects",
+          "Achievements": "Awards"
+        }
+      },
+      "Services": {
+        "Title": "How I can help",
+        "Sub": "Professional services",
+        "More": "Explore services"
+      },
+      "Contact": {
+        "Title": "Contact",
+        "Sub": "Let's build something.",
+        "More": "Contact page",
+        "Items": {
+          "Hello": {
+            "Title": "Say hello",
+            "Desc": "Start a conversation"
+          },
+          "Inquiry": {
+            "Title": "Project inquiry",
+            "Desc": "Freelance or full-time"
+          },
+          "Collab": {
+            "Title": "Collaboration",
+            "Desc": "Build something together"
+          },
+          "Email": {
+            "Title": "Email me",
+            "Desc": "faridraka.work{'@'}gmail.com"
+          }
+        }
+      }
+    }
+  }
+}

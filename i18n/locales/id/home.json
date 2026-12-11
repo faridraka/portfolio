@@ -1,0 +1,74 @@
+{
+  "Home": {
+    "Hero": {
+      "Greeting": "Halo, saya Farid Raka Pratama",
+      "Location": "Berbasis di Jakarta, Indonesia",
+      "Mode": "Onsite/Remote",
+      "Intro": "Saya seorang software engineer yang bersemangat dengan pengalaman membangun aplikasi web yang skalabel."
+    },
+    "Seo": {
+      "Title": "Backend Engineer",
+      "Description": "Portofolio Farid Raka Pratama, backend engineer dengan pengalaman langsung di Golang, gRPC, PostgreSQL, infrastruktur jaringan, dan pengembangan full-stack."
+    },
+    "Explore": {
+      "Title": "Jelajahi karya saya",
+      "Description": "Sekilas tentang proyek, pencapaian, layanan, dan analitik langsung di balik portfolio ini."
+    },
+    "Bento": {
+      "Projects": {
+        "Title": "Proyek",
+        "Count": "{count} proyek selesai",
+        "Desc": "Produk dan eksperimen yang dibangun dari awal sampai akhir.",
+        "More": "Lihat semua proyek"
+      },
+      "About": {
+        "Title": "Tentang saya",
+        "Role": "Software engineer",
+        "Description": "Saya membangun produk web yang andal beserta sistem di baliknya."
+      },
+      "Achievements": {
+        "Title": "Pencapaian",
+        "Count": "{count} kredensial",
+        "More": "Lihat semua pencapaian"
+      },
+      "Dashboard": {
+        "Title": "Dasbor",
+        "Sub": "Analitik langsung · 30 hari terakhir",
+        "Open": "Buka dasbor",
+        "Stats": {
+          "Views": "Dilihat",
+          "Projects": "Proyek",
+          "Achievements": "Penghargaan"
+        }
+      },
+      "Services": {
+        "Title": "Cara saya membantu",
+        "Sub": "Layanan profesional",
+        "More": "Jelajahi layanan"
+      },
+      "Contact": {
+        "Title": "Kontak",
+        "Sub": "Mari membangun sesuatu.",
+        "More": "Halaman kontak",
+        "Items": {
+          "Hello": {
+            "Title": "Sapa saya",
+            "Desc": "Mulai percakapan"
+          },
+          "Inquiry": {
+            "Title": "Pertanyaan proyek",
+            "Desc": "Freelance atau penuh waktu"
+          },
+          "Collab": {
+            "Title": "Kolaborasi",
+            "Desc": "Bangun sesuatu bersama"
+          },
+          "Email": {
+            "Title": "Email saya",
+            "Desc": "faridraka.work{'@'}gmail.com"
+          }
+        }
+      }
+    }
+  }
+}

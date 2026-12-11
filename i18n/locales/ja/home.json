@@ -1,0 +1,74 @@
+{
+  "Home": {
+    "Hero": {
+      "Greeting": "こんにちは、Farid Raka Pratamaです",
+      "Location": "拠点はインドネシア、ジャカルタ",
+      "Mode": "オンサイト／リモート",
+      "Intro": "スケーラブルなWebアプリケーションの構築経験を持つ、情熱的なソフトウェアエンジニアです。"
+    },
+    "Seo": {
+      "Title": "バックエンドエンジニア",
+      "Description": "Farid Raka Pratamaのポートフォリオ。Golang、gRPC、PostgreSQL、ネットワークインフラ、フルスタック開発の実務経験を持つバックエンドエンジニアです。"
+    },
+    "Explore": {
+      "Title": "私の仕事を見る",
+      "Description": "このポートフォリオを支えるプロジェクト、実績、サービス、ライブ分析をまとめて紹介します。"
+    },
+    "Bento": {
+      "Projects": {
+        "Title": "プロジェクト",
+        "Count": "{count}件のプロジェクト",
+        "Desc": "エンドツーエンドで構築したプロダクトと実験。",
+        "More": "すべてのプロジェクトを見る"
+      },
+      "About": {
+        "Title": "プロフィール",
+        "Role": "ソフトウェアエンジニア",
+        "Description": "信頼性の高いWebプロダクトと、その基盤となるシステムを構築しています。"
+      },
+      "Achievements": {
+        "Title": "実績",
+        "Count": "{count}件の資格",
+        "More": "すべての実績を見る"
+      },
+      "Dashboard": {
+        "Title": "ダッシュボード",
+        "Sub": "ライブ分析 · 過去30日間",
+        "Open": "ダッシュボードを開く",
+        "Stats": {
+          "Views": "閲覧数",
+          "Projects": "プロジェクト",
+          "Achievements": "受賞歴"
+        }
+      },
+      "Services": {
+        "Title": "お手伝いできること",
+        "Sub": "プロフェッショナルサービス",
+        "More": "サービスを見る"
+      },
+      "Contact": {
+        "Title": "お問い合わせ",
+        "Sub": "一緒に何かを作りましょう。",
+        "More": "お問い合わせページ",
+        "Items": {
+          "Hello": {
+            "Title": "ご挨拶",
+            "Desc": "まずはお話ししましょう"
+          },
+          "Inquiry": {
+            "Title": "プロジェクト相談",
+            "Desc": "フリーランス・常駐"
+          },
+          "Collab": {
+            "Title": "コラボレーション",
+            "Desc": "一緒に作りましょう"
+          },
+          "Email": {
+            "Title": "メール",
+            "Desc": "faridraka.work{'@'}gmail.com"
+          }
+        }
+      }
+    }
+  }
+}
