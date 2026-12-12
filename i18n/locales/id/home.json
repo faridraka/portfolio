@@ -10,6 +10,10 @@
       "Title": "Backend Engineer",
       "Description": "Portofolio Farid Raka Pratama, backend engineer dengan pengalaman langsung di Golang, gRPC, PostgreSQL, infrastruktur jaringan, dan pengembangan full-stack."
     },
+    "Featured": {
+      "Title": "Catatan terbaru",
+      "Description": "Devlog dan esai terbaru, langsung dari jurnal."
+    },
     "Explore": {
       "Title": "Jelajahi karya saya",
       "Description": "Sekilas tentang proyek, pencapaian, layanan, dan analitik langsung di balik portfolio ini."

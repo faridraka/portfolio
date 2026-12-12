@@ -1,0 +1,18 @@
+{
+  "Notes": {
+    "Title": "ノート",
+    "Description": "開発の過程、問題解決、学んだことを記録する devlog とブログです。",
+    "Seo": {
+      "Title": "ノート",
+      "Description": "ソフトウェアエンジニアリング、個人プロジェクト、そこから得た学びについての devlog とブログ。"
+    },
+    "Tags": {
+      "Devlog": "Devlog",
+      "Blog": "Blog"
+    },
+    "Back": "ノートに戻る",
+    "Breadcrumb": "ノート",
+    "Read": "ノートを読む",
+    "Empty": "まだノートがありません。"
+  }
+}

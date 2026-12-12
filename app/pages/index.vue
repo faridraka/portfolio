@@ -5,6 +5,16 @@ const { t } = useI18n();
 
 usePageSeo("Home");
 
+const { data: featuredNotes } = await useAsyncData("home-featured-notes", () => {
+  let query = queryCollection("notes");
+
+  if (!import.meta.dev) {
+    query = query.where("draft", "=", false);
+  }
+
+  return query.order("date", "DESC").limit(2).all();
+});
+
 definePageMeta({
   key: "home",
   scrollToTop: (to, from) =>
@@ -31,6 +41,8 @@ definePageMeta({
     <hr class="text-zinc-300 dark:text-zinc-900" />
 
     <SkillList />
+
+    <HomeFeatured :notes="featuredNotes ?? []" />
 
     <HomeBento />
   </section>

@@ -1,0 +1,18 @@
+{
+  "Notes": {
+    "Title": "Catatan",
+    "Description": "Devlog dan tulisan blog tentang proses membangun, memperbaiki masalah, dan belajar secara terbuka.",
+    "Seo": {
+      "Title": "Catatan",
+      "Description": "Devlog dan tulisan blog tentang rekayasa perangkat lunak, proyek sampingan, dan pelajaran yang didapat."
+    },
+    "Tags": {
+      "Devlog": "Devlog",
+      "Blog": "Blog"
+    },
+    "Back": "Kembali ke Catatan",
+    "Breadcrumb": "Catatan",
+    "Read": "Baca catatan",
+    "Empty": "Belum ada catatan."
+  }
+}

@@ -50,6 +50,11 @@ const items = computed<NavigationMenuItem[]>(() => [
     to: localePath("/projects"),
   },
   {
+    label: t("Nav.Notes"),
+    icon: "i-lucide-notebook-pen",
+    to: localePath("/notes"),
+  },
+  {
     label: t("Nav.Achievements"),
     icon: "i-lucide-trophy",
     to: localePath("/achievements"),

@@ -2,8 +2,26 @@
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
-  modules: ["@nuxt/ui", "@nuxt/image", "@nuxtjs/i18n", "@vueuse/nuxt",],
+  modules: [
+    "@nuxt/ui",
+    "@nuxt/content",
+    "@nuxt/image",
+    "@nuxtjs/i18n",
+    "@vueuse/nuxt",
+  ],
   css: ["~/assets/css/main.css"],
+  content: {
+    build: {
+      markdown: {
+        highlight: {
+          theme: {
+            default: "github-light",
+            dark: "github-dark",
+          },
+        },
+      },
+    },
+  },
   runtimeConfig: {
     databaseUrl: process.env.DATABASE_URL,
     analyticsSalt: process.env.ANALYTICS_SALT,
@@ -32,19 +50,19 @@ export default defineNuxtConfig({
         code: "en",
         language: "en",
         name: "English",
-        files: ["en/nav.json", "en/error.json", 'en/contact.json', 'en/services.json', 'en/about.json', 'en/dashboard.json', 'en/achievements.json', 'en/projects.json', 'en/home.json'],
+        files: ["en/nav.json", "en/error.json", 'en/contact.json', 'en/services.json', 'en/about.json', 'en/dashboard.json', 'en/achievements.json', 'en/projects.json', 'en/home.json', 'en/notes.json'],
       },
       {
         code: "id",
         language: "id",
         name: "Indonesian",
-        files: ["id/nav.json", "id/error.json", 'id/contact.json', 'id/services.json', 'id/about.json', 'id/dashboard.json', 'id/achievements.json', 'id/projects.json', 'id/home.json'],
+        files: ["id/nav.json", "id/error.json", 'id/contact.json', 'id/services.json', 'id/about.json', 'id/dashboard.json', 'id/achievements.json', 'id/projects.json', 'id/home.json', 'id/notes.json'],
       },
       {
         code: "ja",
         language: "ja",
         name: "日本語",
-        files: ["ja/nav.json", "ja/error.json", 'ja/contact.json', 'ja/services.json', 'ja/about.json', 'ja/dashboard.json', 'ja/achievements.json', 'ja/projects.json', 'ja/home.json'],
+        files: ["ja/nav.json", "ja/error.json", 'ja/contact.json', 'ja/services.json', 'ja/about.json', 'ja/dashboard.json', 'ja/achievements.json', 'ja/projects.json', 'ja/home.json', 'ja/notes.json'],
       },
     ],
   },

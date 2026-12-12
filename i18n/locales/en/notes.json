@@ -1,0 +1,18 @@
+{
+  "Notes": {
+    "Title": "Notes",
+    "Description": "Devlogs and blog posts about building things, fixing problems, and learning in public.",
+    "Seo": {
+      "Title": "Notes",
+      "Description": "Devlogs and blog posts about software engineering, side projects, and lessons learned along the way."
+    },
+    "Tags": {
+      "Devlog": "Devlog",
+      "Blog": "Blog"
+    },
+    "Back": "Back to Notes",
+    "Breadcrumb": "Notes",
+    "Read": "Read note",
+    "Empty": "No notes yet."
+  }
+}

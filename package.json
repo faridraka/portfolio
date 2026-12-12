@@ -19,16 +19,19 @@
     "@iconify-json/lucide": "^1.2.161",
     "@iconify-json/simple-icons": "^1.2.104",
     "@neondatabase/serverless": "^1.2.2",
+    "@nuxt/content": "^3.17.0",
     "@nuxt/image": "^2.2.1",
     "@nuxt/ui": "^4.12.0",
     "@nuxtjs/i18n": "^10.6.0",
     "@vueuse/nuxt": "^15.0.0",
+    "better-sqlite3": "^13.2.0",
     "drizzle-orm": "^0.45.4",
     "gsap": "^3.15.1",
     "nuxt": "^4.6.2",
     "tailwindcss": "^4.3.3",
     "vue": "^3.5.44",
-    "vue-router": "^5.4.0"
+    "vue-router": "^5.4.0",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",

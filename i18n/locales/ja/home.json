@@ -10,6 +10,10 @@
       "Title": "バックエンドエンジニア",
       "Description": "Farid Raka Pratamaのポートフォリオ。Golang、gRPC、PostgreSQL、ネットワークインフラ、フルスタック開発の実務経験を持つバックエンドエンジニアです。"
     },
+    "Featured": {
+      "Title": "最新のノート",
+      "Description": "ジャーナルから届いた最新の開発ログとエッセイ。"
+    },
     "Explore": {
       "Title": "私の仕事を見る",
       "Description": "このポートフォリオを支えるプロジェクト、実績、サービス、ライブ分析をまとめて紹介します。"
