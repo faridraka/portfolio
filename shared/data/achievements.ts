@@ -58,7 +58,7 @@ function driveThumbnail(fileId: string) {
 }
 
 const idn = (certId: string) =>
-  `https://lms.idn.id/?p=1065&certificate_id=${certId}`;
+  `https://learn.idn.id/sertifikat?q=${certId}`;
 const dicoding = (certId: string) =>
   `https://www.dicoding.com/certificates/${certId}`;
 
