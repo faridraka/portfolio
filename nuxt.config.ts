@@ -10,6 +10,10 @@ export default defineNuxtConfig({
     "@vueuse/nuxt",
   ],
   css: ["~/assets/css/main.css"],
+  image: {
+    // Drive thumbnails redirect to the lh3 host, so both must be allowed.
+    domains: ["drive.google.com", "lh3.googleusercontent.com", "placehold.co"],
+  },
   content: {
     build: {
       markdown: {

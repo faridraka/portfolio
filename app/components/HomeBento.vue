@@ -67,8 +67,11 @@ function formatNumber(value: number) {
   return numberFormatter.value.format(value);
 }
 
-function hideBrokenImage(event: Event) {
-  const image = event.currentTarget as HTMLImageElement | null;
+function hideBrokenImage(event: Event | string) {
+  const image =
+    typeof event === "string"
+      ? null
+      : (event.currentTarget as HTMLImageElement | null);
   if (image) image.style.display = "none";
 }
 
@@ -216,12 +219,13 @@ onBeforeUnmount(() => {
                 <div class="absolute inset-0 flex items-center justify-center">
                   <UIcon name="i-lucide-briefcase" class="size-3 text-zinc-400/50" />
                 </div>
-                <img
+                <NuxtImg
                   v-if="project.images.length"
                   :src="project.images[0]?.src"
                   :alt="project.title"
                   width="400"
                   height="300"
+                  format="webp"
                   loading="lazy"
                   decoding="async"
                   class="relative size-full object-cover text-transparent"
@@ -266,11 +270,12 @@ onBeforeUnmount(() => {
           <div
             class="relative mt-6 min-h-0 flex-1 overflow-hidden rounded-xl border border-zinc-200 bg-zinc-900 dark:border-white/10"
           >
-            <img
+            <NuxtImg
               src="/yuichi.jpg"
               :alt="t('About.PortraitAlt')"
               width="800"
               height="1000"
+              format="webp"
               loading="lazy"
               decoding="async"
               class="size-full object-cover grayscale transition-all duration-500 group-hover:scale-105 group-hover:grayscale-0 motion-reduce:transition-none"

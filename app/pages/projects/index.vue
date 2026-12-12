@@ -307,7 +307,7 @@ definePageMeta({
             <div
               class="relative w-full overflow-hidden bg-zinc-100 dark:bg-black/30"
             >
-              <img
+              <NuxtImg
                 v-if="item.images.length"
                 :src="item.images[0]?.src"
                 :alt="
@@ -318,6 +318,8 @@ definePageMeta({
                 "
                 width="1280"
                 height="720"
+                sizes="100vw sm:50vw lg:33vw xl:400px 2xl:440px"
+                format="webp"
                 loading="lazy"
                 decoding="async"
                 class="aspect-video w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"

@@ -156,7 +156,7 @@ definePageMeta({
             class="group relative block w-full overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-100 p-2 text-left transition-colors hover:border-primary/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:p-4 dark:border-zinc-800 dark:bg-black/30"
             @click="isPreviewOpen = true"
           >
-            <img
+            <NuxtImg
               :src="achievement.thumbnail"
               :alt="
                 t('Achievements.Detail.CertificateAlt', {
@@ -165,6 +165,9 @@ definePageMeta({
               "
               width="1200"
               height="900"
+              sizes="100vw lg:50vw"
+              fit="inside"
+              format="webp"
               class="max-h-80 w-full rounded-xl object-contain sm:max-h-105"
             />
 
@@ -372,13 +375,18 @@ definePageMeta({
       >
         <template #body>
           <div class="relative">
-            <img
+            <NuxtImg
               :src="achievement.thumbnail"
               :alt="
                 t('Achievements.Detail.CertificateAlt', {
                   name: achievement.name,
                 })
               "
+              width="1600"
+              height="1200"
+              fit="inside"
+              densities="x1"
+              format="webp"
               class="max-h-[85vh] w-full rounded-xl object-contain"
             />
             <UButton

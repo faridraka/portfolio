@@ -166,7 +166,7 @@ definePageMeta({
                   class="group relative block w-full overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-100 text-left transition-colors hover:border-primary/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:border-zinc-800 dark:bg-black/30"
                   @click="openPreview(item)"
                 >
-                  <img
+                  <NuxtImg
                     :src="item.src"
                     :alt="
                       t('Projects.Detail.ImageAlt', {
@@ -176,6 +176,8 @@ definePageMeta({
                     "
                     width="1600"
                     height="900"
+                    sizes="100vw sm:50vw lg:25vw"
+                    format="webp"
                     loading="lazy"
                     decoding="async"
                     class="aspect-video w-full object-cover"
@@ -367,10 +369,15 @@ definePageMeta({
       >
         <template #body>
           <div class="relative">
-            <img
+            <NuxtImg
               v-if="previewImage"
               :src="previewImage.src"
               :alt="previewImage.alt"
+              width="1600"
+              height="900"
+              fit="inside"
+              densities="x1"
+              format="webp"
               class="max-h-[85vh] w-full rounded-xl object-contain"
             />
             <UButton

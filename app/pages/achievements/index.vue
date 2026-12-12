@@ -309,13 +309,16 @@ definePageMeta({
               class="relative w-full bg-zinc-100 p-2 dark:bg-black/30 sm:p-4"
             >
               <div class="overflow-hidden rounded-lg">
-                <img
+                <NuxtImg
                   :src="item.thumbnail"
                   :alt="
                     t('Achievements.Detail.CertificateAlt', { name: item.name })
                   "
                   width="640"
                   height="480"
+                  sizes="50vw md:33vw lg:25vw xl:280px 2xl:320px"
+                  fit="inside"
+                  format="webp"
                   loading="lazy"
                   decoding="async"
                   class="aspect-4/3 w-full object-contain"

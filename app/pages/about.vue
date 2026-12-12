@@ -139,7 +139,7 @@ definePageMeta({
           <div
             class="relative overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-900 dark:border-zinc-800"
           >
-            <img
+            <NuxtImg
               src="/profile-placeholder.svg"
               :alt="t('About.PotraitAlt')"
               width="800"
