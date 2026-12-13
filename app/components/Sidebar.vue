@@ -102,8 +102,8 @@ const items = computed<NavigationMenuItem[]>(() => [
           />
 
           <UAvatar
-            src="https://placehold.co/600x400"
-            class="size-17 p-1 border-2 border-gray-300 dark:border-gray-600 group-hover:border-primary/80 transition-colors ease-in"
+            src="/logo.png"
+            class="size-17 bg-transparent drop-shadow-[0_0_2px_var(--color-ui-bg)] transition-all group-hover:drop-shadow-[0_0_2px_var(--color-primary-500)]"
           />
           <UUser
             name="Farid Raka Pratama"

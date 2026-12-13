@@ -10,6 +10,14 @@ export default defineNuxtConfig({
     "@vueuse/nuxt",
   ],
   css: ["~/assets/css/main.css"],
+  app: {
+    head: {
+      link: [
+        { rel: "icon", type: "image/png", href: "/logo.png" },
+        { rel: "apple-touch-icon", href: "/logo.png" },
+      ],
+    },
+  },
   image: {
     // Drive thumbnails redirect to the lh3 host, so both must be allowed.
     domains: ["drive.google.com", "lh3.googleusercontent.com", "placehold.co"],
@@ -44,29 +52,62 @@ export default defineNuxtConfig({
     baseUrl: "https://faridraka.dev",
     defaultLocale: "en",
     strategy: "prefix_except_default",
-    detectBrowserLanguage:{
+    detectBrowserLanguage: {
       useCookie: true,
       cookieKey: "i18n_redirected",
-      redirectOn: "root"
+      redirectOn: "root",
     },
     locales: [
       {
         code: "en",
         language: "en",
         name: "English",
-        files: ["en/nav.json", "en/error.json", 'en/contact.json', 'en/services.json', 'en/about.json', 'en/dashboard.json', 'en/achievements.json', 'en/projects.json', 'en/home.json', 'en/notes.json'],
+        files: [
+          "en/nav.json",
+          "en/error.json",
+          "en/contact.json",
+          "en/services.json",
+          "en/about.json",
+          "en/dashboard.json",
+          "en/achievements.json",
+          "en/projects.json",
+          "en/home.json",
+          "en/notes.json",
+        ],
       },
       {
         code: "id",
         language: "id",
         name: "Indonesian",
-        files: ["id/nav.json", "id/error.json", 'id/contact.json', 'id/services.json', 'id/about.json', 'id/dashboard.json', 'id/achievements.json', 'id/projects.json', 'id/home.json', 'id/notes.json'],
+        files: [
+          "id/nav.json",
+          "id/error.json",
+          "id/contact.json",
+          "id/services.json",
+          "id/about.json",
+          "id/dashboard.json",
+          "id/achievements.json",
+          "id/projects.json",
+          "id/home.json",
+          "id/notes.json",
+        ],
       },
       {
         code: "ja",
         language: "ja",
         name: "日本語",
-        files: ["ja/nav.json", "ja/error.json", 'ja/contact.json', 'ja/services.json', 'ja/about.json', 'ja/dashboard.json', 'ja/achievements.json', 'ja/projects.json', 'ja/home.json', 'ja/notes.json'],
+        files: [
+          "ja/nav.json",
+          "ja/error.json",
+          "ja/contact.json",
+          "ja/services.json",
+          "ja/about.json",
+          "ja/dashboard.json",
+          "ja/achievements.json",
+          "ja/projects.json",
+          "ja/home.json",
+          "ja/notes.json",
+        ],
       },
     ],
   },

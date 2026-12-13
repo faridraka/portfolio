@@ -13,7 +13,8 @@ useSeoMeta({
   ogSiteName: SITE_NAME,
   ogType: "website",
   twitterCard: "summary_large_image",
-  // ogImage: "https://domainkamu.com/og-default.png", // 1200x630
+  ogImage: "https://faridraka.dev/logo.png",
+  twitterImage: "https://faridraka.dev/logo.png",
 });
 </script>
 
