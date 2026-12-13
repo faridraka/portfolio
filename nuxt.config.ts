@@ -1,14 +1,32 @@
-// https://nuxt.com/docs/api/configuration/nuxt-config
+import { SITE_NAME, SITE_URL } from "./app/utils/site";
+
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
   modules: [
     "@nuxt/ui",
+    "@nuxtjs/sitemap",
     "@nuxt/content",
     "@nuxt/image",
     "@nuxtjs/i18n",
     "@vueuse/nuxt",
   ],
+  site: {
+    url: SITE_URL,
+    name: SITE_NAME,
+  },
+  sitemap: {
+    sources: ["/api/__sitemap__/urls"],
+    exclude: [
+      "/id/notes",
+      "/id/notes/**",
+      "/ja/notes",
+      "/ja/notes/**",
+      "/dashboard",
+      "/id/dashboard",
+      "/ja/dashboard",
+    ],
+  },
   css: ["~/assets/css/main.css"],
   app: {
     head: {
@@ -49,7 +67,7 @@ export default defineNuxtConfig({
     },
   },
   i18n: {
-    baseUrl: "https://faridraka.dev",
+    baseUrl: SITE_URL,
     defaultLocale: "en",
     strategy: "prefix_except_default",
     detectBrowserLanguage: {

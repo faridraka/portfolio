@@ -180,7 +180,7 @@ definePageMeta({
         </p>
       </header>
 
-      <div data-reveal="content" class="note-prose mx-auto mt-8 max-w-3xl">
+      <div lang="en" data-reveal="content" class="note-prose mx-auto mt-8 max-w-3xl">
         <ContentRenderer :value="note" prose />
       </div>
     </template>
