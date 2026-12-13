@@ -15,6 +15,7 @@ useSeoMeta({
   twitterCard: "summary_large_image",
   ogImage: "https://faridraka.dev/og-default.png",
   twitterImage: "https://faridraka.dev/og-default.png",
+  author: "Farid Raka Pratama",
 });
 </script>
 
