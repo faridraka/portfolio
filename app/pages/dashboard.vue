@@ -28,7 +28,7 @@ const {
   pending,
   error,
   refresh: refreshSummary,
-} = await useFetch<DashboardSummary>("/api/dashboard/summary", {
+} = useLazyFetch<DashboardSummary>("/api/dashboard/summary", {
   query: { days: range },
   key: "dashboard-summary",
   watch: [range],
@@ -38,7 +38,7 @@ const {
   data: github,
   pending: githubPending,
   refresh: refreshGithub,
-} = await useFetch<GitHubProfile | null>("/api/dashboard/github", {
+} = useLazyFetch<GitHubProfile | null>("/api/dashboard/github", {
   key: "dashboard-github",
 });
 
@@ -790,6 +790,15 @@ definePageMeta({
 
               <DashboardContributionGraph :days="github.contributions.days" />
             </div>
+          </div>
+
+          <div
+            v-else-if="githubPending"
+            class="grid gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.5fr)]"
+            aria-hidden="true"
+          >
+            <USkeleton class="h-48 w-full rounded-xl" />
+            <USkeleton class="h-48 w-full rounded-xl" />
           </div>
 
           <UEmpty

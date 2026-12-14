@@ -50,7 +50,7 @@ const contactItems = computed(() =>
 const contactLoop = computed(() => [...contactItems.value, ...contactItems.value]);
 
 // Client-only so the home page can still be rendered statically.
-const { data: summary } = useLazyFetch<DashboardSummary>(
+const { data: summary, status: summaryStatus } = useLazyFetch<DashboardSummary>(
   "/api/dashboard/summary",
   {
     query: { days: 30 },
@@ -77,11 +77,17 @@ function hideBrokenImage(event: Event | string) {
 
 const totalViews = computed(() => summary.value?.totals.views ?? 0);
 
+// "idle" covers SSR and hydration, before the client-only request starts.
+const summaryLoading = computed(
+  () => summaryStatus.value === "idle" || summaryStatus.value === "pending",
+);
+
 const dashboardStats = computed(() => [
   {
     label: t("Home.Bento.Dashboard.Stats.Views"),
     value: formatNumber(totalViews.value),
     icon: "i-lucide-eye",
+    loading: summaryLoading.value,
   },
   {
     label: t("Home.Bento.Dashboard.Stats.Projects"),
@@ -376,14 +382,19 @@ onBeforeUnmount(() => {
                 :name="stat.icon"
                 class="size-3 text-muted transition-colors duration-500 group-hover:text-primary"
               />
-              <span class="text-sm font-bold text-highlighted tabular-nums">
+              <USkeleton v-if="stat.loading" class="h-5 w-8" />
+              <span
+                v-else
+                class="text-sm font-bold text-highlighted tabular-nums"
+              >
                 {{ stat.value }}
               </span>
               <span class="text-[8px] text-muted">{{ stat.label }}</span>
             </div>
           </div>
 
-          <div class="mt-3 flex h-6 items-end gap-[3px]">
+          <USkeleton v-if="summaryLoading" class="mt-3 h-6 w-full" />
+          <div v-else class="mt-3 flex h-6 items-end gap-[3px]">
             <span
               v-for="(bar, index) in chartBars"
               :key="index"
