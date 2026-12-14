@@ -1,5 +1,10 @@
 {
   "Home": {
+    "Skills": {
+      "Title": "Skills",
+      "Description": "My professional skills.",
+      "Tools": "tools"
+    },
     "Hero": {
       "Greeting": "Hi, I'm Farid Raka Pratama",
       "Location": "Based in Jakarta, Indonesia",

@@ -1,5 +1,10 @@
 {
   "Home": {
+    "Skills": {
+      "Title": "Keahlian",
+      "Description": "Keahlian profesional saya.",
+      "Tools": "tools"
+    },
     "Hero": {
       "Greeting": "Halo, saya Farid Raka Pratama",
       "Location": "Berbasis di Jakarta, Indonesia",

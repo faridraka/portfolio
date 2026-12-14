@@ -97,7 +97,7 @@ const items = computed<NavigationMenuItem[]>(() => [
             color="neutral"
             variant="ghost"
             class="absolute inset-e-0 top-0 lg:hidden"
-            aria-label="Close navigation"
+            :aria-label="t('Nav.CloseNavigation')"
             @click="close"
           />
 
@@ -107,7 +107,7 @@ const items = computed<NavigationMenuItem[]>(() => [
           />
           <UUser
             name="Farid Raka Pratama"
-            description="Software Engineer | IT Enthusiast"
+            :description="t('Nav.Tagline')"
             class="text-center"
           />
 
@@ -134,7 +134,7 @@ const items = computed<NavigationMenuItem[]>(() => [
       <template #footer>
         <div class="flex flex-col items-center gap-2 p-2">
           <p class="text-[9px] font-normal text-muted-foreground text-center">
-            &copy; 2024 Farid Raka Pratama. All rights reserved.
+            &copy; 2024 Farid Raka Pratama. {{ t("Nav.Rights") }}
           </p>
         </div>
       </template>
@@ -150,7 +150,7 @@ const items = computed<NavigationMenuItem[]>(() => [
           icon="i-lucide-menu"
           color="neutral"
           variant="ghost"
-          aria-label="Open navigation"
+          :aria-label="t('Nav.OpenNavigation')"
           aria-haspopup="dialog"
           :aria-expanded="open"
           @click="open = true"

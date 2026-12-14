@@ -2,6 +2,8 @@
 import gsap from "gsap";
 import { skills } from "#shared/data/skills";
 
+const { t } = useI18n();
+
 const rail = useTemplateRef<HTMLUListElement>("rail");
 const entered = useState("skills:entered", () => false);
 
@@ -126,15 +128,15 @@ onBeforeUnmount(() => {
 <template>
   <section class="flex flex-col gap-2">
     <Header
-      title="Skills"
+      :title="t('Home.Skills.Title')"
       size="section"
-      description="My professional skills."
+      :description="t('Home.Skills.Description')"
       icon="boxicons:code-alt"
       :divider="false"
     >
       <template #actions>
         <p class="hidden font-mono text-xs tabular-nums text-muted sm:block">
-          <span class="text-highlighted">{{ skills.length }}</span> tools
+          <span class="text-highlighted">{{ skills.length }}</span> {{ t("Home.Skills.Tools") }}
         </p>
       </template>
     </Header>

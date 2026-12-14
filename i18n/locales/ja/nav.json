@@ -1,5 +1,9 @@
 {
   "Nav": {
+    "Rights": "無断転載を禁じます。",
+    "Tagline": "ソフトウェアエンジニア | IT愛好家",
+    "OpenNavigation": "ナビゲーションを開く",
+    "CloseNavigation": "ナビゲーションを閉じる",
     "Home": "ホーム",
     "About": "私について",
     "Services": "サービス",

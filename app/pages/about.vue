@@ -141,7 +141,7 @@ definePageMeta({
           >
             <NuxtImg
               src="/profile-placeholder.svg"
-              :alt="t('About.PotraitAlt')"
+              :alt="t('About.PortraitAlt')"
               width="800"
               height="1000"
               loading="eager"
@@ -232,7 +232,7 @@ definePageMeta({
       ref="timelineSection"
       data-reveal="section"
       class="mt-14 sm:mt-16"
-      aria-label="Work experience"
+      :aria-label="t('About.Work.Title')"
     >
       <Header
         :title="t('About.Work.Title')"
@@ -317,7 +317,7 @@ definePageMeta({
     <section
       data-reveal="section"
       class="mt-14 sm:mt-16"
-      aria-label="Education"
+      :aria-label="t('About.Education.Title')"
     >
       <Header
         :title="t('About.Education.Title')"

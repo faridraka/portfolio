@@ -1,5 +1,9 @@
 {
   "Nav": {
+    "Rights": "All rights reserved.",
+    "Tagline": "Software Engineer | IT Enthusiast",
+    "OpenNavigation": "Open navigation",
+    "CloseNavigation": "Close navigation",
     "Home": "Home",
     "About": "About",
     "Services": "Services",
