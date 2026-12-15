@@ -31,7 +31,7 @@ function scrollToTop() {
       color="primary"
       size="lg"
       square
-      class="fixed bottom-6 end-6 z-40 rounded-full shadow-lg"
+      class="fixed bottom-[calc(5.5rem_+_env(safe-area-inset-bottom))] end-4 z-30 rounded-full shadow-lg md:bottom-6 md:end-6"
       :aria-label="t('Nav.ScrollToTop')"
       @click="scrollToTop"
     />

@@ -16,60 +16,14 @@ withDefaults(
 );
 
 const { t } = useI18n();
-const localePath = useLocalePath();
-const route = useRoute();
 const open = ref(true);
-const isMobile = useMediaQuery("(max-width: 1023.98px)");
+const { items: navigationItems } = useNavigation();
 
-watch(
-  () => route.fullPath,
-  () => {
-    if (isMobile.value) open.value = false;
-  },
+// The sidebar stays the single source of truth for navigation. Mobile and
+// tablet render the same destinations through their own presentation.
+const items = computed<NavigationMenuItem[]>(() =>
+  navigationItems.value.map(({ label, icon, to }) => ({ label, icon, to })),
 );
-
-const items = computed<NavigationMenuItem[]>(() => [
-  {
-    label: t("Nav.Home"),
-    icon: "i-lucide-house",
-    to: localePath("/"),
-  },
-  {
-    label: t("Nav.About"),
-    icon: "i-lucide-user",
-    to: localePath("/about"),
-  },
-  {
-    label: t("Nav.Services"),
-    icon: "i-lucide-server",
-    to: localePath("/services"),
-  },
-  {
-    label: t("Nav.Projects"),
-    icon: "i-lucide-briefcase",
-    to: localePath("/projects"),
-  },
-  {
-    label: t("Nav.Notes"),
-    icon: "i-lucide-notebook-pen",
-    to: localePath("/notes"),
-  },
-  {
-    label: t("Nav.Achievements"),
-    icon: "i-lucide-trophy",
-    to: localePath("/achievements"),
-  },
-  {
-    label: t("Nav.Dashboard"),
-    icon: "i-lucide-layout-dashboard",
-    to: localePath("/dashboard"),
-  },
-  {
-    label: t("Nav.Contact"),
-    icon: "i-lucide-mail",
-    to: localePath("/contact"),
-  },
-]);
 </script>
 
 <template>
@@ -143,21 +97,9 @@ const items = computed<NavigationMenuItem[]>(() => [
     <div
       class="flex-1 min-w-0 flex flex-col overflow-x-clip lg:peer-data-[variant=floating]:my-4 peer-data-[variant=inset]:m-4 lg:peer-data-[variant=inset]:not-peer-data-[collapsible=offcanvas]:ms-0 peer-data-[variant=inset]:rounded-xl peer-data-[variant=inset]:shadow-sm peer-data-[variant=inset]:ring peer-data-[variant=inset]:ring-default bg-default"
     >
-      <header
-        class="sticky top-0 z-20 flex items-center gap-2 border-b border-default bg-default/90 px-4 py-3 backdrop-blur lg:hidden"
+      <main
+        class="flex-1 px-4 pt-[calc(2rem_+_env(safe-area-inset-top))] pb-[calc(6rem_+_env(safe-area-inset-bottom))] sm:px-6 md:pt-[calc(5.5rem_+_env(safe-area-inset-top))] md:pb-[calc(2.5rem_+_env(safe-area-inset-bottom))] lg:px-12 lg:pt-16 lg:pb-16"
       >
-        <UButton
-          icon="i-lucide-menu"
-          color="neutral"
-          variant="ghost"
-          :aria-label="t('Nav.OpenNavigation')"
-          aria-haspopup="dialog"
-          :aria-expanded="open"
-          @click="open = true"
-        />
-      </header>
-
-      <main class="flex-1 px-4 py-8 sm:px-6 md:py-10 lg:px-12 lg:py-16">
         <slot />
       </main>
     </div>
