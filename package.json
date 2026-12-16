@@ -15,7 +15,9 @@
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
+    "@iconify-json/at-icons": "^1.2.5",
     "@iconify-json/boxicons": "^1.2.0",
+    "@iconify-json/icon-park-outline": "^1.2.4",
     "@iconify-json/lucide": "^1.2.161",
     "@iconify-json/simple-icons": "^1.2.104",
     "@neondatabase/serverless": "^1.2.2",
@@ -35,8 +37,6 @@
     "zod": "^3.25.76"
   },
   "devDependencies": {
-    "@iconify-json/at-icons": "^1.2.5",
-    "@iconify-json/icon-park-outline": "^1.2.4",
     "@types/node": "^26.6.11",
     "dotenv": "^18.0.10",
     "drizzle-kit": "^0.31.11",
