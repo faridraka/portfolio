@@ -24,17 +24,24 @@ definePageMeta({
 <template>
   <section class="flex flex-col gap-8">
     <div>
-      <h1 class="text-5xl font-bold tracking-tighter flex items-center gap-2">
+      <h1 class="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
         {{ t("Home.Hero.Greeting") }}
-        <UIcon name="icon-park-outline:success" class="text-primary" />
+        <UIcon
+          name="icon-park-outline:success"
+          class="text-primary inline-block align-[-0.125em] ms-2"
+        />
       </h1>
-      <div class="flex items-center gap-2 text-muted">
-        <UIcon name="at-icons:location" class="size-4" />
-        <h3>{{ t("Home.Hero.Location") }}</h3>
-        &middot;
-        <span class="text-primary animate-pulse">{{
-          t("Home.Hero.Mode")
-        }}</span>
+      <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-muted">
+        <div class="flex min-w-0 items-center gap-2">
+          <UIcon name="at-icons:location" class="size-4 shrink-0" />
+          <h3>{{ t("Home.Hero.Location") }}</h3>
+        </div>
+        <div class="flex shrink-0 items-center gap-2 whitespace-nowrap">
+          <span aria-hidden="true">&middot;</span>
+          <span class="text-primary animate-pulse">{{
+            t("Home.Hero.Mode")
+          }}</span>
+        </div>
       </div>
     </div>
     <p>{{ t("Home.Hero.Intro") }}</p>
