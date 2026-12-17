@@ -88,7 +88,7 @@ const items = computed<NavigationMenuItem[]>(() =>
       <template #footer>
         <div class="flex flex-col items-center gap-2 p-2">
           <p class="text-[9px] font-normal text-muted-foreground text-center">
-            &copy; 2024 Farid Raka Pratama. {{ t("Nav.Rights") }}
+            &copy; 2026 Farid Raka Pratama. {{ t("Nav.Rights") }}
           </p>
         </div>
       </template>
